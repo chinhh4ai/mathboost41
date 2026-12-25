@@ -4,8 +4,9 @@ build/
 .env
 *.log
 .DS_Store
-# Chứa tên học sinh: chép tay sang máy chủ, không đưa lên GitHub.
+# Cơ sở dữ liệu có tên học sinh. Chỉ data/initial.db được đưa lên, và repo phải để RIÊNG TƯ.
 data/*.db
 
 *.db
 *.xlsx
+!data/initial.db

@@ -7,7 +7,7 @@ React + Vite, Express, SQLite (một file, không cần Firebase hay tài khoả
 ## Chạy bằng Docker Compose
 
 1. Chép `.env.example` thành `.env` và đặt `TEACHER_PASSWORD`.
-2. Đặt `initial.db` vào thư mục `data/`.
+2. `data/initial.db` đã có sẵn trong repo; thay bằng file khác nếu cần.
 3. `docker compose up -d --build`, rồi mở http://localhost:8080 (đổi cổng bằng `APP_PORT`).
 
 `data/initial.db` chỉ được nạp ở **lần chạy đầu tiên**. Sau đó dữ liệu nằm trong volume `mathboost-data`, build lại không mất. Muốn nạp lại: Giao bài → Dữ liệu và đặt lại → Nạp lại initial.db.
@@ -34,7 +34,7 @@ npm run seed -- "../Danh_sach_hoc_sinh 44 có sđt.xlsx"           # có dữ li
 npm run seed -- "../Danh_sach_hoc_sinh 44 có sđt.xlsx" --empty   # chỉ danh sách lớp
 ```
 
-Số điện thoại, mã định danh, ngày sinh không được đưa vào cơ sở dữ liệu. File vẫn có tên học sinh nên đã được bỏ qua trong `.gitignore`.
+Số điện thoại, mã định danh, ngày sinh không được đưa vào cơ sở dữ liệu. File vẫn có tên học sinh, nên repo này phải để **riêng tư**. Trước khi mở công khai, xóa `data/initial.db` khỏi cả lịch sử git.
 
 ## Phát triển
 
