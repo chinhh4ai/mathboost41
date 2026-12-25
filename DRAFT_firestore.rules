@@ -1,0 +1,141 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidAssignment(data) {
+      return data.keys().hasAll([
+          'teacherId', 'teacherDisplayName', 'title', 'className',
+          'description', 'allowHints', 'status', 'questions',
+          'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'teacherId', 'teacherDisplayName', 'title', 'className',
+          'description', 'allowHints', 'status', 'questions',
+          'createdAt', 'updatedAt'
+        ])
+        && data.teacherId is string && isValidId(data.teacherId)
+        && data.teacherDisplayName is string && data.teacherDisplayName.size() >= 1 && data.teacherDisplayName.size() <= 80
+        && data.title is string && data.title.size() >= 2 && data.title.size() <= 140
+        && data.className is string && data.className.size() >= 1 && data.className.size() <= 40
+        && data.description is string && data.description.size() <= 600
+        && data.allowHints is bool
+        && data.status in ['open', 'closed']
+        && data.questions is list && data.questions.size() >= 1 && data.questions.size() <= 15
+        && data.questions[0] is map
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSubmission(data) {
+      return data.keys().hasAll([
+          'studentName', 'groupName', 'score', 'totalQuestions',
+          'answers', 'studentNote', 'submittedAt'
+        ])
+        && data.keys().hasOnly([
+          'studentName', 'groupName', 'score', 'totalQuestions',
+          'answers', 'studentNote', 'teacherNote', 'submittedAt'
+        ])
+        && data.studentName is string && data.studentName.size() >= 2 && data.studentName.size() <= 80
+        && data.groupName is string && data.groupName.size() >= 1 && data.groupName.size() <= 40
+        && data.score is number && data.score >= 0 && data.score <= 15
+        && data.totalQuestions is number && data.totalQuestions >= 1 && data.totalQuestions <= 15
+        && data.score <= data.totalQuestions
+        && data.answers is list && data.answers.size() >= 1 && data.answers.size() <= 15
+        && data.answers[0] is map
+        && data.studentNote is string && data.studentNote.size() <= 1000
+        && (!('teacherNote' in data) || (data.teacherNote is string && data.teacherNote.size() <= 500))
+        && data.submittedAt is timestamp;
+    }
+
+    function isAssignmentOwner(assignmentId) {
+      return isVerifiedUser()
+        && exists(/databases/$(database)/documents/assignments/$(assignmentId))
+        && get(/databases/$(database)/documents/assignments/$(assignmentId)).data.teacherId == request.auth.uid;
+    }
+
+    match /assignments/{assignmentId} {
+      // Students open a specific share link /?phieu=<assignmentId>
+      allow get: if isValidId(assignmentId);
+
+      // Only the owning teacher can list their assignments
+      allow list: if isSignedIn() && resource.data.teacherId == request.auth.uid;
+
+      allow create: if isVerifiedUser()
+        && isValidId(assignmentId)
+        && isValidAssignment(incoming())
+        && incoming().teacherId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(assignmentId)
+        && existing().teacherId == request.auth.uid
+        && isValidAssignment(incoming())
+        && incoming().teacherId == existing().teacherId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'teacherDisplayName', 'title', 'className', 'description',
+          'allowHints', 'status', 'questions', 'updatedAt'
+        ]);
+
+      allow delete: if isVerifiedUser()
+        && isValidId(assignmentId)
+        && existing().teacherId == request.auth.uid;
+
+      match /submissions/{submissionId} {
+        // Strict privacy: only the assignment's teacher can read or list submissions
+        allow get: if isValidId(assignmentId) && isValidId(submissionId) && isAssignmentOwner(assignmentId);
+        allow list: if isAssignmentOwner(assignmentId);
+
+        // Students submit using the share link while assignment is open; teacherNote forbidden on create
+        allow create: if isValidId(assignmentId)
+          && isValidId(submissionId)
+          && isValidSubmission(incoming())
+          && !('teacherNote' in incoming())
+          && incoming().submittedAt == request.time
+          && exists(/databases/$(database)/documents/assignments/$(assignmentId))
+          && get(/databases/$(database)/documents/assignments/$(assignmentId)).data.status == 'open';
+
+        // Teacher can only add or edit teacherNote without altering student answers or score
+        allow update: if isVerifiedUser()
+          && isValidId(assignmentId)
+          && isValidId(submissionId)
+          && isAssignmentOwner(assignmentId)
+          && isValidSubmission(incoming())
+          && incoming().submittedAt == existing().submittedAt
+          && incoming().diff(existing()).affectedKeys().hasOnly(['teacherNote']);
+
+        allow delete: if isVerifiedUser()
+          && isValidId(assignmentId)
+          && isValidId(submissionId)
+          && isAssignmentOwner(assignmentId);
+      }
+    }
+  }
+}

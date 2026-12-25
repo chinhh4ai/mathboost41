@@ -1,0 +1,6 @@
+{
+  "name": "MathBoost 4",
+  "description": "Nền tảng học tập MathBoost 4 kết hợp trợ lý toán học AI hỗ trợ học sinh lớp 4 giải toán có lời văn nhằm phát triển năng lực giải quyết vấn đề toán học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

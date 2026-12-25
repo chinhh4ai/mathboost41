@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Be Vietnam Pro", system-ui, sans-serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-mb-blue-bg: #EEF6FF;
+  --color-mb-blue-border: #CFE3FA;
+  --color-mb-blue-ink: #175C8E;
+
+  --color-mb-amber-bg: #FFF7E8;
+  --color-mb-amber-border: #F3DEC0;
+  --color-mb-amber-ink: #9A5509;
+
+  --color-mb-mint-bg: #EDF9F1;
+  --color-mb-mint-border: #CBEBD6;
+  --color-mb-mint-ink: #176A41;
+
+  --color-mb-lavender-bg: #F4F0FF;
+  --color-mb-lavender-border: #DFD4FA;
+  --color-mb-lavender-ink: #5B31AD;
+
+  --color-mb-rose-bg: #FFF1F1;
+  --color-mb-rose-border: #F7D4D6;
+  --color-mb-rose-ink: #A03038;
+
+  --color-mb-teal-bg: #ECFAFA;
+  --color-mb-teal-border: #C4EBEB;
+  --color-mb-teal-ink: #0F6760;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, textarea, select {
+    &:focus-visible {
+      outline: 2px solid #175c8e;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
