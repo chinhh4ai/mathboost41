@@ -1,8 +1,11 @@
 node_modules/
-build/
 dist/
-coverage/
-.DS_Store
+build/
+.env
 *.log
-.env*
-!.env.example
+.DS_Store
+# Chứa tên học sinh: chép tay sang máy chủ, không đưa lên GitHub.
+data/*.db
+
+*.db
+*.xlsx

@@ -1,364 +1,155 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { Header } from "./components/Header";
-import { HomeView } from "./components/HomeView";
-import { LearnView } from "./components/LearnView";
-import { ProblemBankView } from "./components/ProblemBankView";
-import { TutorChatView } from "./components/TutorChatView";
-import { PracticeView } from "./components/PracticeView";
-import { ProgressView } from "./components/ProgressView";
-import { TeacherView } from "./components/TeacherView";
-import { StudentAssignmentView } from "./components/StudentAssignmentView";
-import {
-  MathProblem,
-  NavTab,
-  PortfolioItem,
-  ProblemCategory,
-  StudentProgressState,
-} from "./types";
-import {
-  DEFAULT_PROGRESS,
-  loadProgress,
-  saveProgress,
-  withTodayRecorded,
-} from "./utils/storage";
+import { Menu, X } from "lucide-react";
+import { lazy, Suspense, useCallback, useEffect, useState } from "react";
+import type { MathProblem, ProblemCategory } from "../shared/types.ts";
+import { type Attempt, EMPTY, loadProgress, saveProgress } from "./lib/progress.ts";
+import { BankPage } from "./pages/Bank.tsx";
+import { HomePage } from "./pages/Home.tsx";
+import { LearnPage } from "./pages/Learn.tsx";
+import { PracticePage } from "./pages/Practice.tsx";
+import { ProgressPage } from "./pages/Progress.tsx";
+import { SubmitPage } from "./pages/Submit.tsx";
+import { TutorPage } from "./pages/Tutor.tsx";
 
-function getInitialPhieuFromUrl(): string | null {
-  try {
-    const params = new URLSearchParams(window.location.search);
-    const val = params.get("phieu")?.trim();
-    return val ? val : null;
-  } catch {
-    return null;
-  }
-}
+const TeacherPage = lazy(() => import("./pages/Teacher.tsx"));
+const ReportPage = lazy(() => import("./pages/Report.tsx"));
 
-export default function App() {
-  const initialPhieu = useMemo(() => getInitialPhieuFromUrl(), []);
-  const [activeTab, setActiveTab] = useState<NavTab>(
-    initialPhieu ? "submit" : "home"
-  );
-  const [activeAssignmentId, setActiveAssignmentId] = useState<string | null>(
-    initialPhieu
-  );
-  const [progress, setProgress] = useState<StudentProgressState>(() =>
-    loadProgress()
-  );
+export type Route = "trang-chu" | "kien-thuc" | "dang-toan" | "luyen-tap" | "giao-bai" | "bao-cao" | "tro-ly-ai" | "tien-bo" | "nop-bai";
+const ROUTES: Route[] = ["trang-chu", "kien-thuc", "dang-toan", "luyen-tap", "giao-bai", "bao-cao", "tro-ly-ai", "tien-bo", "nop-bai"];
+const NAV: { id: Route; label: string }[] = [
+  { id: "trang-chu", label: "Trang chủ" },
+  { id: "kien-thuc", label: "Kiến thức" },
+  { id: "dang-toan", label: "Dạng toán" },
+  { id: "luyen-tap", label: "Luyện tập" },
+  { id: "giao-bai", label: "Giao bài" },
+  { id: "bao-cao", label: "Báo cáo" },
+];
 
-  // Cross-tab deep links
-  const [pendingAiProblem, setPendingAiProblem] = useState<MathProblem | null>(
-    null
-  );
-  const [pendingBankProblemId, setPendingBankProblemId] = useState<
-    string | null
-  >(null);
-  const [pendingPracticeCat, setPendingPracticeCat] =
-    useState<ProblemCategory | null>(null);
+const readRoute = (): Route => {
+  const h = location.hash.replace(/^#\/?/, "") as Route;
+  return ROUTES.includes(h) ? h : "trang-chu";
+};
+const readSheet = () => new URLSearchParams(location.search).get("phieu")?.trim() || null;
 
+export function App() {
+  const [route, setRoute] = useState<Route>(readRoute);
+  const [sheet, setSheet] = useState<string | null>(readSheet);
+  const [progress, setProgress] = useState(loadProgress);
+  const [menu, setMenu] = useState(false);
+  const [aiProblem, setAiProblem] = useState<MathProblem | null>(null);
+  const [bankId, setBankId] = useState<string | null>(null);
+  const [practice, setPractice] = useState<ProblemCategory | null>(null);
+
+  useEffect(() => saveProgress(progress), [progress]);
   useEffect(() => {
-    saveProgress(progress);
-  }, [progress]);
-
-  const navigate = useCallback((tab: NavTab) => {
-    setActiveTab(tab);
-    if (tab !== "submit") {
-      // Clear ?phieu= query param cleanly when leaving student assignment view
-      try {
-        const url = new URL(window.location.href);
-        if (url.searchParams.has("phieu")) {
-          url.searchParams.delete("phieu");
-          window.history.replaceState({}, "", url.pathname + url.search);
-        }
-      } catch {
-        // ignore history error
-      }
-    }
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    const sync = () => {
+      setRoute(readRoute());
+      setSheet(readSheet());
+    };
+    addEventListener("popstate", sync);
+    return () => removeEventListener("popstate", sync);
   }, []);
 
-  const handleOpenStudentAssignment = useCallback((id: string) => {
-    setActiveAssignmentId(id || null);
-    setActiveTab("submit");
-    try {
-      const url = new URL(window.location.href);
-      if (id) {
-        url.searchParams.set("phieu", id);
-      } else {
-        url.searchParams.delete("phieu");
-      }
-      window.history.replaceState({}, "", url.pathname + url.search);
-    } catch {
-      // ignore
-    }
-    window.scrollTo({ top: 0, behavior: "smooth" });
+  const go = useCallback((r: Route) => {
+    history.pushState(null, "", `${location.pathname}#/${r}`);
+    setSheet(null);
+    setRoute(r);
+    setMenu(false);
+    scrollTo(0, 0);
   }, []);
+  const openSheet = (id: string) => {
+    history.pushState(null, "", `${location.pathname}?phieu=${encodeURIComponent(id)}`);
+    setSheet(id);
+    scrollTo(0, 0);
+  };
+  const askAi = (p: MathProblem) => {
+    setAiProblem(p);
+    go("tro-ly-ai");
+  };
+  const record = (a: Omit<Attempt, "at">) =>
+    setProgress((p) => ({ ...p, attempts: [{ ...a, at: new Date().toISOString() }, ...p.attempts].slice(0, 300) }));
+  const savePortfolio = (item: { title: string; prompt: string; work: string }) =>
+    setProgress((p) => ({ ...p, portfolio: [{ ...item, id: crypto.randomUUID?.() ?? String(Date.now()), at: new Date().toISOString() }, ...p.portfolio].slice(0, 80) }));
 
-  const solvedProblemIds = useMemo(
-    () =>
-      new Set(
-        progress.attempts.filter((a) => a.correct).map((a) => a.problemId)
-      ),
-    [progress.attempts]
-  );
-
-  const handleAskAiProblem = useCallback(
-    (problem: MathProblem) => {
-      setPendingAiProblem(problem);
-      navigate("tutor");
-    },
-    [navigate]
-  );
-
-  const handleOpenProblemInBank = useCallback(
-    (problem: MathProblem) => {
-      setPendingBankProblemId(problem.id);
-      navigate("bank");
-    },
-    [navigate]
-  );
-
-  const handlePracticeCategory = useCallback(
-    (cat: ProblemCategory) => {
-      setPendingPracticeCat(cat);
-      navigate("practice");
-    },
-    [navigate]
-  );
-
-  const handleToggleLesson = useCallback((id: ProblemCategory) => {
-    setProgress((prev) => {
-      const exists = prev.completedLessons.includes(id);
-      const completedLessons = exists
-        ? prev.completedLessons.filter((item) => item !== id)
-        : [...prev.completedLessons, id];
-      return {
-        ...prev,
-        completedLessons,
-        studyDates: withTodayRecorded(prev.studyDates),
-      };
-    });
-  }, []);
-
-  const handleRecordAttempt = useCallback(
-    (params: {
-      problem: MathProblem;
-      studentAnswer: string;
-      correct: boolean;
-      usedHint: boolean;
-      source: "bank" | "practice";
-    }) => {
-      setProgress((prev) => ({
-        ...prev,
-        attempts: [
-          {
-            id: `att-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
-            problemId: params.problem.id,
-            problemTitle: params.problem.title,
-            category: params.problem.category,
-            studentAnswer: params.studentAnswer,
-            correct: params.correct,
-            usedHint: params.usedHint,
-            timestamp: new Date().toISOString(),
-            source: params.source,
-          },
-          ...prev.attempts,
-        ].slice(0, 120),
-        studyDates: withTodayRecorded(prev.studyDates),
-      }));
-    },
-    []
-  );
-
-  const handleSaveToPortfolio = useCallback(
-    (params: {
-      title: string;
-      category: ProblemCategory;
-      prompt: string;
-      studentWork: string;
-      reflection?: string;
-      source: PortfolioItem["source"];
-    }) => {
-      setProgress((prev) => ({
-        ...prev,
-        portfolio: [
-          {
-            id: `pf-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
-            title: params.title,
-            category: params.category,
-            prompt: params.prompt,
-            studentWork: params.studentWork,
-            reflection: params.reflection,
-            createdAt: new Date().toISOString(),
-            source: params.source,
-          },
-          ...prev.portfolio,
-        ].slice(0, 80),
-        studyDates: withTodayRecorded(prev.studyDates),
-      }));
-    },
-    []
-  );
-
-  const handleAiTurnCompleted = useCallback(() => {
-    setProgress((prev) => ({
-      ...prev,
-      aiMessagesCount: prev.aiMessagesCount + 1,
-      studyDates: withTodayRecorded(prev.studyDates),
-    }));
-  }, []);
-
-  const handleUpdateProfile = useCallback((name: string, className: string) => {
-    setProgress((prev) => ({
-      ...prev,
-      studentName: name,
-      className,
-    }));
-  }, []);
-
-  const handleDeletePortfolioItem = useCallback((id: string) => {
-    setProgress((prev) => ({
-      ...prev,
-      portfolio: prev.portfolio.filter((item) => item.id !== id),
-    }));
-  }, []);
-
-  const handleResetAllProgress = useCallback(() => {
-    setProgress(DEFAULT_PROGRESS);
-  }, []);
-
-  // Strict distraction-free assignment mode when opened via teacher's ?phieu= link
-  if (activeTab === "submit" && activeAssignmentId) {
-    return (
-      <StudentAssignmentView
-        assignmentId={activeAssignmentId}
-        isFocusLinkMode={true}
-        onSelectAssignmentId={handleOpenStudentAssignment}
-        onExit={() => navigate("home")}
-      />
-    );
-  }
+  // Mở từ link cô gửi: chỉ hiện phiếu bài tập, không có thanh điều hướng.
+  if (sheet) return <SubmitPage key={sheet} sheetId={sheet} onExit={() => go("trang-chu")} />;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-slate-900">
-      <Header activeTab={activeTab} onNavigate={navigate} />
+    <div className="flex min-h-screen flex-col">
+      <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white">
+        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-4 sm:px-6">
+          <button type="button" onClick={() => go("trang-chu")} className="font-display text-lg font-extrabold whitespace-nowrap text-brand">MathBoost 4</button>
+          <nav aria-label="Điều hướng chính" className="hidden h-full items-center gap-6 md:flex">
+            {NAV.map((n) => (
+              <button key={n.id} type="button" onClick={() => go(n.id)} aria-current={route === n.id ? "page" : undefined}
+                className={`h-full border-b-2 pt-0.5 text-sm font-medium whitespace-nowrap ${route === n.id ? "border-brand text-brand" : "border-transparent text-slate-600 hover:text-slate-900"}`}>
+                {n.label}
+              </button>
+            ))}
+          </nav>
+          <div className="flex items-center gap-2">
+            <button type="button" onClick={() => go("tro-ly-ai")} className="btn bg-grape text-white hover:bg-grape-dark">Trợ lý AI</button>
+            <button type="button" onClick={() => setMenu(!menu)} aria-expanded={menu} aria-label="Menu" className="rounded-lg p-2.5 text-slate-700 hover:bg-slate-100 md:hidden">
+              {menu ? <X className="size-5" /> : <Menu className="size-5" />}
+            </button>
+          </div>
+        </div>
+        {menu && (
+          <nav aria-label="Điều hướng di động" className="border-t border-slate-200 px-4 py-2 md:hidden">
+            {NAV.map((n) => (
+              <button key={n.id} type="button" onClick={() => go(n.id)}
+                className={`block w-full rounded-lg px-3 py-3 text-left text-base font-medium ${route === n.id ? "bg-brand-soft text-brand" : "text-slate-700"}`}>{n.label}</button>
+            ))}
+          </nav>
+        )}
+      </header>
 
       <main className="flex-1">
-        {activeTab === "home" && (
-          <HomeView
-            progress={progress}
-            onNavigate={navigate}
-            onAskAiProblem={handleAskAiProblem}
-            onOpenProblemInBank={handleOpenProblemInBank}
-          />
-        )}
-
-        {activeTab === "learn" && (
-          <LearnView
-            completedLessons={progress.completedLessons}
-            onToggleLesson={handleToggleLesson}
-            onPracticeCategory={handlePracticeCategory}
-            onNavigate={navigate}
-          />
-        )}
-
-        {activeTab === "bank" && (
-          <ProblemBankView
-            solvedProblemIds={solvedProblemIds}
-            initialProblemId={pendingBankProblemId}
-            onClearInitialProblem={() => setPendingBankProblemId(null)}
-            onAskAiProblem={handleAskAiProblem}
-            onRecordAttempt={handleRecordAttempt}
-            onSaveToPortfolio={handleSaveToPortfolio}
-          />
-        )}
-
-        {activeTab === "tutor" && (
-          <TutorChatView
-            pendingProblem={pendingAiProblem}
-            onConsumePendingProblem={() => setPendingAiProblem(null)}
-            onAiTurnCompleted={handleAiTurnCompleted}
-            onSaveToPortfolio={handleSaveToPortfolio}
-          />
-        )}
-
-        {activeTab === "practice" && (
-          <PracticeView
-            initialCategory={pendingPracticeCat}
-            onClearInitialCategory={() => setPendingPracticeCat(null)}
-            onAskAiProblem={handleAskAiProblem}
-            onRecordAttempt={handleRecordAttempt}
-          />
-        )}
-
-        {activeTab === "progress" && (
-          <ProgressView
-            progress={progress}
-            onUpdateProfile={handleUpdateProfile}
-            onAddManualPortfolio={(params) =>
-              handleSaveToPortfolio({ ...params, source: "manual" })
-            }
-            onDeletePortfolioItem={handleDeletePortfolioItem}
-            onResetAllProgress={handleResetAllProgress}
-          />
-        )}
-
-        {activeTab === "teacher" && (
-          <TeacherView onOpenStudentLink={handleOpenStudentAssignment} />
-        )}
-
-        {activeTab === "submit" && (
-          <StudentAssignmentView
-            assignmentId={activeAssignmentId}
-            isFocusLinkMode={false}
-            onSelectAssignmentId={handleOpenStudentAssignment}
-            onExit={() => navigate("home")}
-          />
-        )}
+        <Suspense fallback={<p className="page text-slate-600">Đang tải…</p>}>
+          {route === "trang-chu" && <HomePage go={go} askAi={askAi} openProblem={(id) => { setBankId(id); go("dang-toan"); }} />}
+          {route === "kien-thuc" && (
+            <LearnPage done={progress.lessons}
+              toggle={(id) => setProgress((p) => ({ ...p, lessons: p.lessons.includes(id) ? p.lessons.filter((x) => x !== id) : [...p.lessons, id] }))}
+              practice={(c) => { setPractice(c); go("luyen-tap"); }} />
+          )}
+          {route === "dang-toan" && <BankPage key={bankId} initialId={bankId} progress={progress} record={record} askAi={askAi} save={savePortfolio} />}
+          {route === "luyen-tap" && <PracticePage key={practice} initial={practice} clearInitial={() => setPractice(null)} record={record} askAi={askAi} />}
+          {route === "tro-ly-ai" && <TutorPage problem={aiProblem} clearProblem={() => setAiProblem(null)} onTurn={() => setProgress((p) => ({ ...p, aiTurns: p.aiTurns + 1 }))} save={savePortfolio} />}
+          {route === "tien-bo" && (
+            <ProgressPage progress={progress} rename={(name) => setProgress((p) => ({ ...p, name }))}
+              removeItem={(id) => setProgress((p) => ({ ...p, portfolio: p.portfolio.filter((x) => x.id !== id) }))} reset={() => setProgress(EMPTY)} />
+          )}
+          {route === "nop-bai" && <OpenSheet onOpen={openSheet} />}
+          {route === "giao-bai" && <TeacherPage go={go} />}
+          {route === "bao-cao" && <ReportPage go={go} />}
+        </Suspense>
       </main>
 
-      <footer className="border-t border-slate-200 bg-white no-print">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
-          <p className="font-medium text-slate-600">
-            MathBoost 4 · Cùng học – Cùng giải toán – Cùng tiến bộ
-          </p>
-          <div className="flex flex-wrap items-center gap-4">
-            <button
-              type="button"
-              onClick={() => navigate("learn")}
-              className="hover:text-slate-900 cursor-pointer"
-            >
-              Kiến thức
-            </button>
-            <button
-              type="button"
-              onClick={() => navigate("bank")}
-              className="hover:text-slate-900 cursor-pointer"
-            >
-              Kho dạng toán
-            </button>
-            <button
-              type="button"
-              onClick={() => navigate("teacher")}
-              className="hover:text-slate-900 cursor-pointer"
-            >
-              Góc Giáo viên
-            </button>
-            <button
-              type="button"
-              onClick={() => navigate("submit")}
-              className="hover:text-slate-900 cursor-pointer"
-            >
-              Nộp bài giao
-            </button>
-            <button
-              type="button"
-              onClick={() => navigate("progress")}
-              className="hover:text-slate-900 cursor-pointer"
-            >
-              Góc tiến bộ
-            </button>
+      <footer className="no-print border-t border-slate-200 bg-white">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-6 text-sm text-slate-600 sm:flex-row sm:px-6">
+          <p className="font-medium">MathBoost 4 · Cùng học – Cùng giải toán – Cùng tiến bộ</p>
+          <div className="flex gap-5">
+            <button type="button" onClick={() => go("nop-bai")} className="hover:text-slate-900">Nhập mã phiếu</button>
+            <button type="button" onClick={() => go("tien-bo")} className="hover:text-slate-900">Góc tiến bộ</button>
           </div>
         </div>
       </footer>
     </div>
+  );
+}
+
+function OpenSheet({ onOpen }: { onOpen: (id: string) => void }) {
+  const [code, setCode] = useState("");
+  return (
+    <form className="page max-w-lg! space-y-4" onSubmit={(e) => {
+      e.preventDefault();
+      // Dán cả đường link cũng được.
+      const id = /phieu=([\w-]+)/.exec(code)?.[1] ?? code.trim();
+      if (id) onOpen(id);
+    }}>
+      <h1 className="text-3xl font-extrabold">Làm phiếu cô giao</h1>
+      <label className="block text-base font-semibold" htmlFor="code">Mã phiếu hoặc đường link cô gửi</label>
+      <input id="code" className="field w-full text-base" value={code} onChange={(e) => setCode(e.target.value)} autoComplete="off" />
+      <button className="btn-primary w-full" disabled={!code.trim()}>Mở phiếu bài tập</button>
+    </form>
   );
 }

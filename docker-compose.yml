@@ -1,0 +1,17 @@
+name: mathboost4
+services:
+  web:
+    build: .
+    image: mathboost4:latest
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:3000"
+    environment:
+      TEACHER_PASSWORD: ${TEACHER_PASSWORD:?Hãy đặt TEACHER_PASSWORD trong file .env}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+    volumes:
+      - mathboost-data:/data      # cơ sở dữ liệu đang chạy và các bản sao lưu
+      - ./data:/seed:ro           # initial.db, nạp vào lần chạy đầu tiên
+volumes:
+  mathboost-data:

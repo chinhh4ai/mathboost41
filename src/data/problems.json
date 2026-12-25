@@ -1,0 +1,4228 @@
+[
+ {
+  "id": "bbt-1",
+  "title": "Mua vở và bút chì",
+  "category": "ba-buoc-tinh",
+  "difficulty": "easy",
+  "prompt": "An mua 4 quyển vở, mỗi quyển giá 8 000 đồng và 3 cái bút chì, mỗi cái giá 5 000 đồng. Hỏi An phải trả cô bán hàng tất cả bao nhiêu tiền?",
+  "givenFacts": [
+   "4 quyển vở, mỗi quyển 8 000 đồng",
+   "3 cái bút chì, mỗi cái 5 000 đồng"
+  ],
+  "questionAsked": "Tính tổng số tiền An phải trả cô bán hàng.",
+  "hints": [
+   "Bước 1: Tìm số tiền mua 4 quyển vở.",
+   "Bước 2: Tìm số tiền mua 3 cái bút chì.",
+   "Bước 3: Cộng hai số tiền vừa tìm được."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tiền An mua 4 quyển vở là:",
+    "expression": "8 000 × 4 = 32 000 (đồng)"
+   },
+   {
+    "label": "Số tiền An mua 3 cái bút chì là:",
+    "expression": "5 000 × 3 = 15 000 (đồng)"
+   },
+   {
+    "label": "Số tiền An phải trả cô bán hàng tất cả là:",
+    "expression": "32 000 + 15 000 = 47 000 (đồng)"
+   }
+  ],
+  "checkNote": "47 000 - 15 000 = 32 000 (đồng); 32 000 : 4 = 8 000 (đồng).",
+  "finalAnswerText": "47 000 đồng",
+  "answers": [
+   {
+    "label": "Tổng số tiền An phải trả",
+    "value": 47000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "bbt-2",
+  "title": "Quyên góp sách thư viện",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Trong đợt ủng hộ thư viện, khối Bốn quyên góp được 125 quyển sách. Khối Năm quyên góp được nhiều hơn khối Bốn 35 quyển sách. Khối Ba quyên góp được ít hơn khối Năm 40 quyển sách. Hỏi cả ba khối quyên góp được tất cả bao nhiêu quyển sách?",
+  "givenFacts": [
+   "Khối Bốn: 125 quyển sách",
+   "Khối Năm nhiều hơn khối Bốn: 35 quyển",
+   "Khối Ba ít hơn khối Năm: 40 quyển"
+  ],
+  "questionAsked": "Tìm tổng số quyển sách cả ba khối quyên góp được.",
+  "hints": [
+   "Bước 1: Tìm số sách khối Năm quyên góp được (125 + 35).",
+   "Bước 2: Tìm số sách khối Ba quyên góp được (lấy khối Năm trừ 40).",
+   "Bước 3: Cộng số sách của cả ba khối."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số quyển sách khối Năm quyên góp được là:",
+    "expression": "125 + 35 = 160 (quyển)"
+   },
+   {
+    "label": "Số quyển sách khối Ba quyên góp được là:",
+    "expression": "160 - 40 = 120 (quyển)"
+   },
+   {
+    "label": "Số quyển sách cả ba khối quyên góp được là:",
+    "expression": "125 + 160 + 120 = 405 (quyển)"
+   }
+  ],
+  "checkNote": "125 + 160 = 285; 285 + 120 = 405 (quyển sách).",
+  "finalAnswerText": "405 quyển sách",
+  "answers": [
+   {
+    "label": "Tổng số sách cả ba khối",
+    "value": 405,
+    "unit": "quyển sách"
+   }
+  ]
+ },
+ {
+  "id": "bbt-3",
+  "title": "Tiền trả lại khi đi chợ",
+  "category": "ba-buoc-tinh",
+  "difficulty": "advanced",
+  "prompt": "Mẹ đi chợ mua 2 kg cam giá 30 000 đồng một ki-lô-gam và 1 kg táo giá 45 000 đồng. Mẹ đưa cho cô bán hàng 150 000 đồng. Hỏi cô bán hàng phải trả lại mẹ bao nhiêu tiền?",
+  "givenFacts": [
+   "2 kg cam, mỗi kg 30 000 đồng",
+   "1 kg táo giá 45 000 đồng",
+   "Mẹ đưa: 150 000 đồng"
+  ],
+  "questionAsked": "Tìm số tiền cô bán hàng phải trả lại mẹ.",
+  "hints": [
+   "Bước 1: Tìm số tiền mẹ mua 2 kg cam.",
+   "Bước 2: Tìm tổng số tiền mua cam và táo.",
+   "Bước 3: Lấy 150 000 đồng trừ đi tổng tiền hàng."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tiền mẹ mua 2 kg cam là:",
+    "expression": "30 000 × 2 = 60 000 (đồng)"
+   },
+   {
+    "label": "Tổng số tiền mẹ mua cam và táo là:",
+    "expression": "60 000 + 45 000 = 105 000 (đồng)"
+   },
+   {
+    "label": "Số tiền cô bán hàng phải trả lại mẹ là:",
+    "expression": "150 000 - 105 000 = 45 000 (đồng)"
+   }
+  ],
+  "checkNote": "105 000 + 45 000 = 150 000 (đồng) — đúng với số tiền mẹ đưa.",
+  "finalAnswerText": "45 000 đồng",
+  "answers": [
+   {
+    "label": "Số tiền trả lại mẹ",
+    "value": 45000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "bbt-4",
+  "title": "Bán gạo trong ba ngày",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một cửa hàng ngày thứ nhất bán được 2 450 kg gạo, ngày thứ hai bán được nhiều hơn ngày thứ nhất 350 kg. Ngày thứ ba bán được ít hơn tổng số gạo hai ngày đầu 1 200 kg. Hỏi cả ba ngày cửa hàng bán được bao nhiêu ki-lô-gam gạo?",
+  "givenFacts": [
+   "Ngày thứ nhất: 2 450 kg gạo",
+   "Ngày thứ hai nhiều hơn ngày thứ nhất: 350 kg",
+   "Ngày thứ ba ít hơn tổng hai ngày đầu: 1 200 kg"
+  ],
+  "questionAsked": "Tìm tổng số ki-lô-gam gạo cả ba ngày cửa hàng bán được.",
+  "hints": [
+   "Bước 1: Tìm số gạo bán được trong ngày thứ hai (2 450 + 350).",
+   "Bước 2: Tìm tổng hai ngày đầu rồi trừ 1 200 để ra ngày thứ ba.",
+   "Bước 3: Cộng số gạo của cả ba ngày."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam gạo ngày thứ hai bán được là:",
+    "expression": "2 450 + 350 = 2 800 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo ngày thứ ba bán được là:",
+    "expression": "(2 450 + 2 800) - 1 200 = 4 050 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo cả ba ngày cửa hàng bán được là:",
+    "expression": "2 450 + 2 800 + 4 050 = 9 300 (kg)"
+   }
+  ],
+  "checkNote": "2 450 + 2 800 = 5 250; 5 250 + 4 050 = 9 300 (kg).",
+  "finalAnswerText": "9 300 kg",
+  "answers": [
+   {
+    "label": "Số gạo cả ba ngày bán được",
+    "value": 9300,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "bbt-5",
+  "title": "Mua thêm và chuyển sách thư viện",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một thư viện có 3 250 quyển sách. Nhà trường mua thêm 1 480 quyển sách, sau đó chuyển 925 quyển sách đến thư viện của điểm trường khác. Hỏi thư viện còn lại bao nhiêu quyển sách?",
+  "givenFacts": [
+   "Ban đầu: 3 250 quyển sách",
+   "Mua thêm: 1 480 quyển sách",
+   "Chuyển đi: 925 quyển sách"
+  ],
+  "questionAsked": "Tìm số quyển sách thư viện còn lại.",
+  "hints": [
+   "Bước 1: Tìm tổng số sách sau khi nhà trường mua thêm.",
+   "Bước 2: Lấy tổng vừa tìm được trừ đi số sách chuyển đi."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số quyển sách thư viện có sau khi mua thêm là:",
+    "expression": "3 250 + 1 480 = 4 730 (quyển)"
+   },
+   {
+    "label": "Số quyển sách thư viện còn lại là:",
+    "expression": "4 730 - 925 = 3 805 (quyển)"
+   }
+  ],
+  "checkNote": "3 805 + 925 = 4 730 (quyển); 4 730 - 1 480 = 3 250 (quyển).",
+  "finalAnswerText": "3 805 quyển sách",
+  "answers": [
+   {
+    "label": "Số quyển sách thư viện còn lại",
+    "value": 3805,
+    "unit": "quyển sách"
+   }
+  ]
+ },
+ {
+  "id": "bbt-6",
+  "title": "Trang trại nuôi gà và vịt",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một trang trại nuôi 2 450 con gà, số vịt ít hơn số gà 675 con. Trang trại bán đi 850 con gà và 425 con vịt. Hỏi trang trại còn lại tất cả bao nhiêu con gà và vịt?",
+  "givenFacts": [
+   "Số gà ban đầu: 2 450 con",
+   "Số vịt ít hơn số gà: 675 con",
+   "Bán đi: 850 con gà và 425 con vịt"
+  ],
+  "questionAsked": "Tìm tổng số con gà và vịt trang trại còn lại.",
+  "hints": [
+   "Bước 1: Tìm số con vịt lúc đầu (2 450 - 675).",
+   "Bước 2: Tìm tổng số gà và vịt lúc đầu (hoặc tìm số gà, số vịt còn lại).",
+   "Bước 3: Trừ đi số gà và vịt đã bán để ra số con còn lại."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số con vịt lúc đầu trang trại nuôi là:",
+    "expression": "2 450 - 675 = 1 775 (con)"
+   },
+   {
+    "label": "Tổng số con gà và vịt lúc đầu là:",
+    "expression": "2 450 + 1 775 = 4 225 (con)"
+   },
+   {
+    "label": "Số con gà và vịt trang trại còn lại là:",
+    "expression": "4 225 - (850 + 425) = 2 950 (con)"
+   }
+  ],
+  "checkNote": "Gà còn 1 600 con, vịt còn 1 350 con; 1 600 + 1 350 = 2 950 (con).",
+  "finalAnswerText": "2 950 con",
+  "answers": [
+   {
+    "label": "Tổng số gà và vịt còn lại",
+    "value": 2950,
+    "unit": "con"
+   }
+  ]
+ },
+ {
+  "id": "bbt-7",
+  "title": "Sản xuất khẩu trang trong ba tuần",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một nhà máy sản xuất được 12 500 chiếc khẩu trang trong tuần thứ nhất. Tuần thứ hai sản xuất nhiều hơn tuần thứ nhất 2 350 chiếc. Tuần thứ ba sản xuất ít hơn tuần thứ hai 1 750 chiếc. Hỏi cả ba tuần nhà máy sản xuất được bao nhiêu chiếc khẩu trang?",
+  "givenFacts": [
+   "Tuần thứ nhất: 12 500 chiếc",
+   "Tuần thứ hai nhiều hơn tuần thứ nhất: 2 350 chiếc",
+   "Tuần thứ ba ít hơn tuần thứ hai: 1 750 chiếc"
+  ],
+  "questionAsked": "Tìm tổng số khẩu trang nhà máy sản xuất trong cả ba tuần.",
+  "hints": [
+   "Bước 1: Tìm số khẩu trang tuần thứ hai (12 500 + 2 350).",
+   "Bước 2: Lấy kết quả tuần thứ hai trừ đi 1 750 để ra tuần thứ ba.",
+   "Bước 3: Cộng số khẩu trang của cả ba tuần."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số chiếc khẩu trang tuần thứ hai sản xuất được là:",
+    "expression": "12 500 + 2 350 = 14 850 (chiếc)"
+   },
+   {
+    "label": "Số chiếc khẩu trang tuần thứ ba sản xuất được là:",
+    "expression": "14 850 - 1 750 = 13 100 (chiếc)"
+   },
+   {
+    "label": "Số chiếc khẩu trang cả ba tuần sản xuất được là:",
+    "expression": "12 500 + 14 850 + 13 100 = 40 450 (chiếc)"
+   }
+  ],
+  "checkNote": "12 500 + 14 850 = 27 350; 27 350 + 13 100 = 40 450 (chiếc).",
+  "finalAnswerText": "40 450 chiếc khẩu trang",
+  "answers": [
+   {
+    "label": "Tổng số khẩu trang cả ba tuần",
+    "value": 40450,
+    "unit": "chiếc khẩu trang"
+   }
+  ]
+ },
+ {
+  "id": "bbt-8",
+  "title": "Cửa hàng bán dầu",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một cửa hàng có 8 500 lít dầu. Buổi sáng bán được 2 350 lít, buổi chiều bán được nhiều hơn buổi sáng 475 lít. Hỏi cửa hàng còn lại bao nhiêu lít dầu?",
+  "givenFacts": [
+   "Ban đầu: 8 500 lít dầu",
+   "Buổi sáng bán: 2 350 lít",
+   "Buổi chiều bán nhiều hơn buổi sáng: 475 lít"
+  ],
+  "questionAsked": "Tìm số lít dầu cửa hàng còn lại.",
+  "hints": [
+   "Bước 1: Tìm số lít dầu buổi chiều bán được (2 350 + 475).",
+   "Bước 2: Tìm tổng số lít dầu cả hai buổi bán được.",
+   "Bước 3: Lấy 8 500 trừ đi tổng số lít dầu đã bán."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số lít dầu buổi chiều bán được là:",
+    "expression": "2 350 + 475 = 2 825 (lít)"
+   },
+   {
+    "label": "Số lít dầu cả hai buổi bán được là:",
+    "expression": "2 350 + 2 825 = 5 175 (lít)"
+   },
+   {
+    "label": "Số lít dầu cửa hàng còn lại là:",
+    "expression": "8 500 - 5 175 = 3 325 (lít)"
+   }
+  ],
+  "checkNote": "5 175 + 3 325 = 8 500 (lít dầu).",
+  "finalAnswerText": "3 325 lít dầu",
+  "answers": [
+   {
+    "label": "Số lít dầu còn lại",
+    "value": 3325,
+    "unit": "lít dầu"
+   }
+  ]
+ },
+ {
+  "id": "bbt-9",
+  "title": "Học sinh chuyển đến và chuyển đi",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một trường tiểu học có 1 250 học sinh nam và 1 180 học sinh nữ. Trong năm học, có thêm 85 học sinh chuyển đến và 45 học sinh chuyển đi. Hỏi hiện nay trường có tất cả bao nhiêu học sinh?",
+  "givenFacts": [
+   "Ban đầu: 1 250 nam và 1 180 nữ",
+   "Chuyển đến: 85 học sinh",
+   "Chuyển đi: 45 học sinh"
+  ],
+  "questionAsked": "Tìm tổng số học sinh hiện nay của trường.",
+  "hints": [
+   "Bước 1: Tìm tổng số học sinh ban đầu của trường.",
+   "Bước 2: Cộng thêm 85 học sinh chuyển đến.",
+   "Bước 3: Trừ đi 45 học sinh chuyển đi."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số học sinh ban đầu của trường là:",
+    "expression": "1 250 + 1 180 = 2 430 (học sinh)"
+   },
+   {
+    "label": "Số học sinh sau khi có thêm bạn chuyển đến là:",
+    "expression": "2 430 + 85 = 2 515 (học sinh)"
+   },
+   {
+    "label": "Số học sinh hiện nay trường có là:",
+    "expression": "2 515 - 45 = 2 470 (học sinh)"
+   }
+  ],
+  "checkNote": "2 430 + (85 - 45) = 2 430 + 40 = 2 470 (học sinh).",
+  "finalAnswerText": "2 470 học sinh",
+  "answers": [
+   {
+    "label": "Số học sinh hiện nay",
+    "value": 2470,
+    "unit": "học sinh"
+   }
+  ]
+ },
+ {
+  "id": "bbt-10",
+  "title": "Sửa đường trong ba tháng",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một đội công nhân sửa được 2 450 m đường trong tháng thứ nhất. Tháng thứ hai sửa được nhiều hơn tháng thứ nhất 350 m. Tháng thứ ba sửa được ít hơn tháng thứ nhất 275 m. Hỏi cả ba tháng đội công nhân sửa được bao nhiêu mét đường?",
+  "givenFacts": [
+   "Tháng thứ nhất: 2 450 m",
+   "Tháng thứ hai nhiều hơn tháng thứ nhất: 350 m",
+   "Tháng thứ ba ít hơn tháng thứ nhất: 275 m"
+  ],
+  "questionAsked": "Tìm tổng số mét đường cả ba tháng đội sửa được.",
+  "hints": [
+   "Bước 1: Tìm số mét đường sửa được tháng thứ hai (2 450 + 350).",
+   "Bước 2: Tìm số mét đường sửa được tháng thứ ba (2 450 - 275).",
+   "Bước 3: Cộng số mét đường của cả ba tháng."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số mét đường tháng thứ hai sửa được là:",
+    "expression": "2 450 + 350 = 2 800 (m)"
+   },
+   {
+    "label": "Số mét đường tháng thứ ba sửa được là:",
+    "expression": "2 450 - 275 = 2 175 (m)"
+   },
+   {
+    "label": "Số mét đường cả ba tháng đội công nhân sửa được là:",
+    "expression": "2 450 + 2 800 + 2 175 = 7 425 (m)"
+   }
+  ],
+  "checkNote": "2 450 + 2 800 = 5 250; 5 250 + 2 175 = 7 425 (m).",
+  "finalAnswerText": "7 425 m",
+  "answers": [
+   {
+    "label": "Số mét đường cả ba tháng",
+    "value": 7425,
+    "unit": "m"
+   }
+  ]
+ },
+ {
+  "id": "bbt-11",
+  "title": "Cửa hàng bán vở",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một cửa hàng nhập về 5 250 quyển vở. Ngày thứ nhất bán được 1 450 quyển, ngày thứ hai bán được nhiều hơn ngày thứ nhất 275 quyển. Hỏi cửa hàng còn lại bao nhiêu quyển vở?",
+  "givenFacts": [
+   "Nhập về: 5 250 quyển vở",
+   "Ngày thứ nhất bán: 1 450 quyển",
+   "Ngày thứ hai bán nhiều hơn ngày thứ nhất: 275 quyển"
+  ],
+  "questionAsked": "Tìm số quyển vở cửa hàng còn lại.",
+  "hints": [
+   "Bước 1: Tìm số vở bán ngày thứ hai (1 450 + 275).",
+   "Bước 2: Tìm tổng số vở bán trong cả hai ngày.",
+   "Bước 3: Lấy 5 250 trừ đi tổng số vở đã bán."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số quyển vở ngày thứ hai bán được là:",
+    "expression": "1 450 + 275 = 1 725 (quyển)"
+   },
+   {
+    "label": "Số quyển vở cả hai ngày bán được là:",
+    "expression": "1 450 + 1 725 = 3 175 (quyển)"
+   },
+   {
+    "label": "Số quyển vở cửa hàng còn lại là:",
+    "expression": "5 250 - 3 175 = 2 075 (quyển)"
+   }
+  ],
+  "checkNote": "3 175 + 2 075 = 5 250 (quyển vở).",
+  "finalAnswerText": "2 075 quyển vở",
+  "answers": [
+   {
+    "label": "Số quyển vở còn lại",
+    "value": 2075,
+    "unit": "quyển vở"
+   }
+  ]
+ },
+ {
+  "id": "bbt-12",
+  "title": "Sản phẩm của ba phân xưởng",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một nhà máy có 3 phân xưởng. Phân xưởng thứ nhất sản xuất được 4 250 sản phẩm. Phân xưởng thứ hai sản xuất nhiều hơn phân xưởng thứ nhất 750 sản phẩm. Phân xưởng thứ ba sản xuất ít hơn tổng số sản phẩm của hai phân xưởng đầu 2 500 sản phẩm. Hỏi cả ba phân xưởng sản xuất được bao nhiêu sản phẩm?",
+  "givenFacts": [
+   "Phân xưởng thứ nhất: 4 250 sản phẩm",
+   "Phân xưởng thứ hai nhiều hơn thứ nhất: 750 sản phẩm",
+   "Phân xưởng thứ ba ít hơn tổng hai phân xưởng đầu: 2 500 sản phẩm"
+  ],
+  "questionAsked": "Tìm tổng số sản phẩm cả ba phân xưởng sản xuất được.",
+  "hints": [
+   "Bước 1: Tìm số sản phẩm của phân xưởng thứ hai (4 250 + 750).",
+   "Bước 2: Lấy tổng hai phân xưởng đầu trừ đi 2 500 để ra phân xưởng thứ ba.",
+   "Bước 3: Cộng số sản phẩm của cả ba phân xưởng."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số sản phẩm phân xưởng thứ hai sản xuất được là:",
+    "expression": "4 250 + 750 = 5 000 (sản phẩm)"
+   },
+   {
+    "label": "Số sản phẩm phân xưởng thứ ba sản xuất được là:",
+    "expression": "(4 250 + 5 000) - 2 500 = 6 750 (sản phẩm)"
+   },
+   {
+    "label": "Số sản phẩm cả ba phân xưởng sản xuất được là:",
+    "expression": "4 250 + 5 000 + 6 750 = 16 000 (sản phẩm)"
+   }
+  ],
+  "checkNote": "4 250 + 5 000 = 9 250; 9 250 + 6 750 = 16 000 (sản phẩm).",
+  "finalAnswerText": "16 000 sản phẩm",
+  "answers": [
+   {
+    "label": "Tổng số sản phẩm cả ba phân xưởng",
+    "value": 16000,
+    "unit": "sản phẩm"
+   }
+  ]
+ },
+ {
+  "id": "bbt-13",
+  "title": "Sách Tiếng Việt và sách Toán ở thư viện",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một thư viện có 4 850 quyển sách Tiếng Việt và 3 750 quyển sách Toán. Thư viện được bổ sung thêm 1 250 quyển sách các loại. Sau đó, thư viện tặng cho học sinh vùng khó khăn 1 475 quyển sách. Hỏi thư viện còn lại bao nhiêu quyển sách?",
+  "givenFacts": [
+   "Ban đầu: 4 850 sách Tiếng Việt và 3 750 sách Toán",
+   "Bổ sung thêm: 1 250 quyển sách",
+   "Tặng đi: 1 475 quyển sách"
+  ],
+  "questionAsked": "Tìm số quyển sách thư viện còn lại.",
+  "hints": [
+   "Bước 1: Tìm tổng số sách ban đầu (Tiếng Việt + Toán).",
+   "Bước 2: Cộng thêm 1 250 quyển sách được bổ sung.",
+   "Bước 3: Trừ đi 1 475 quyển sách đã tặng."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số sách ban đầu của thư viện là:",
+    "expression": "4 850 + 3 750 = 8 600 (quyển)"
+   },
+   {
+    "label": "Số quyển sách sau khi được bổ sung thêm là:",
+    "expression": "8 600 + 1 250 = 9 850 (quyển)"
+   },
+   {
+    "label": "Số quyển sách thư viện còn lại là:",
+    "expression": "9 850 - 1 475 = 8 375 (quyển)"
+   }
+  ],
+  "checkNote": "8 375 + 1 475 = 9 850; 9 850 - 1 250 = 8 600 (quyển sách).",
+  "finalAnswerText": "8 375 quyển sách",
+  "answers": [
+   {
+    "label": "Số quyển sách còn lại",
+    "value": 8375,
+    "unit": "quyển sách"
+   }
+  ]
+ },
+ {
+  "id": "th-0",
+  "title": "Tiền tiết kiệm của Mai và Mi",
+  "category": "tong-hieu",
+  "difficulty": "easy",
+  "prompt": "Mai và Mi tiết kiệm được 80 000 đồng, Mai hơn Mi 10 000 đồng. Hỏi mỗi bạn tiết kiệm được bao nhiêu tiền?",
+  "givenFacts": [
+   "Tổng số tiền hai bạn: 80 000 đồng",
+   "Mai tiết kiệm hơn Mi: 10 000 đồng"
+  ],
+  "questionAsked": "Tìm số tiền mỗi bạn tiết kiệm được (Mai và Mi).",
+  "hints": [
+   "Đây là dạng toán Tìm hai số khi biết tổng và hiệu. Bạn Mai là số lớn, bạn Mi là số bé.",
+   "Tìm số tiền của Mai: (Tổng + Hiệu) : 2.",
+   "Tìm số tiền của Mi: (Tổng - Hiệu) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tiền Mai tiết kiệm được là:",
+    "expression": "(80 000 + 10 000) : 2 = 45 000 (đồng)"
+   },
+   {
+    "label": "Số tiền Mi tiết kiệm được là:",
+    "expression": "(80 000 - 10 000) : 2 = 35 000 (đồng)"
+   }
+  ],
+  "checkNote": "45 000 + 35 000 = 80 000 (đồng) và 45 000 - 35 000 = 10 000 (đồng).",
+  "finalAnswerText": "Mai: 45 000 đồng; Mi: 35 000 đồng",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Mai",
+   "topParts": 4.5,
+   "bottomLabel": "Mi",
+   "bottomParts": 3,
+   "totalLabel": "80 000 đồng",
+   "diffLabel": "10 000 đồng",
+   "topAskLabel": "? đồng",
+   "bottomAskLabel": "? đồng"
+  },
+  "secondaryQuestion": "Sau khi tìm Mai = 45 000 đồng, em tính Mi bằng bao nhiêu?",
+  "answers": [
+   {
+    "label": "Mai",
+    "value": 45000,
+    "unit": "đồng"
+   },
+   {
+    "label": "Mi",
+    "value": 35000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "th-1",
+  "title": "Số học sinh lớp 4/14",
+  "category": "tong-hieu",
+  "difficulty": "easy",
+  "prompt": "Lớp 4/14 có 36 học sinh. Số học sinh nữ nhiều hơn số học sinh nam là 4 bạn. Hỏi lớp 4/14 có bao nhiêu học sinh nữ?",
+  "givenFacts": [
+   "Tổng số học sinh: 36 học sinh",
+   "Nữ nhiều hơn nam: 4 học sinh"
+  ],
+  "questionAsked": "Tìm số học sinh nữ (số lớn).",
+  "hints": [
+   "Đây là dạng toán Tìm hai số khi biết tổng và hiệu. Số học sinh nữ là số lớn.",
+   "Số học sinh nữ = (Tổng + Hiệu) : 2.",
+   "Số học sinh nam = (Tổng - Hiệu) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số học sinh nữ của lớp 4/14 là:",
+    "expression": "(36 + 4) : 2 = 20 (học sinh)"
+   }
+  ],
+  "checkNote": "20 + 16 = 36 (học sinh) và 20 - 16 = 4 (học sinh).",
+  "finalAnswerText": "20 học sinh",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Nữ",
+   "topParts": 4.5,
+   "bottomLabel": "Nam",
+   "bottomParts": 3.3,
+   "totalLabel": "36 học sinh",
+   "diffLabel": "4 học sinh",
+   "topAskLabel": "? học sinh",
+   "bottomAskLabel": "? học sinh"
+  },
+  "answers": [
+   {
+    "label": "Số học sinh nữ",
+    "value": 20,
+    "unit": "học sinh"
+   }
+  ]
+ },
+ {
+  "id": "th-2",
+  "title": "Thư viện hai ngăn sách",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai ngăn sách của thư viện có tất cả 128 quyển sách. Biết ngăn trên ít hơn ngăn dưới 16 quyển sách. Hỏi mỗi ngăn có bao nhiêu quyển sách?",
+  "givenFacts": [
+   "Tổng số sách: 128 quyển",
+   "Ngăn trên ít hơn ngăn dưới: 16 quyển"
+  ],
+  "questionAsked": "Tìm số sách ở ngăn trên và ngăn dưới.",
+  "hints": [
+   "Ngăn trên ít hơn ngăn dưới nên ngăn trên là số bé, ngăn dưới là số lớn.",
+   "Số sách ngăn trên = (Tổng - Hiệu) : 2.",
+   "Số sách ngăn dưới = (Tổng + Hiệu) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số quyển sách ở ngăn trên là:",
+    "expression": "(128 - 16) : 2 = 56 (quyển)"
+   },
+   {
+    "label": "Số quyển sách ở ngăn dưới là:",
+    "expression": "(128 + 16) : 2 = 72 (quyển)"
+   }
+  ],
+  "checkNote": "56 + 72 = 128 (quyển) và 72 - 56 = 16 (quyển).",
+  "finalAnswerText": "Ngăn trên: 56 quyển; Ngăn dưới: 72 quyển",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Ngăn trên",
+   "topParts": 3.2,
+   "bottomLabel": "Ngăn dưới",
+   "bottomParts": 4.5,
+   "totalLabel": "128 quyển",
+   "diffLabel": "16 quyển",
+   "topAskLabel": "? quyển",
+   "bottomAskLabel": "? quyển"
+  },
+  "answers": [
+   {
+    "label": "Ngăn trên",
+    "value": 56,
+    "unit": "quyển"
+   },
+   {
+    "label": "Ngăn dưới",
+    "value": 72,
+    "unit": "quyển"
+   }
+  ]
+ },
+ {
+  "id": "th-3",
+  "title": "Hai đội thu hoạch cam",
+  "category": "tong-hieu",
+  "difficulty": "advanced",
+  "prompt": "Hai đội thu hoạch được tất cả 1 tấn 4 tạ cam. Đội Một thu hoạch nhiều hơn đội Hai là 2 tạ cam. Hỏi mỗi đội thu hoạch được bao nhiêu tạ cam?",
+  "givenFacts": [
+   "Tổng: 1 tấn 4 tạ cam (cần đổi ra tạ)",
+   "Hiệu: 2 tạ cam"
+  ],
+  "questionAsked": "Tìm số tạ cam của đội Một và đội Hai.",
+  "hints": [
+   "Trước tiên, em hãy đổi 1 tấn 4 tạ sang cùng đơn vị tạ (1 tấn = 10 tạ).",
+   "Ta có Tổng = 14 tạ và Hiệu = 2 tạ.",
+   "Đội Một = (14 + 2) : 2; đội Hai = (14 - 2) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Đổi:",
+    "expression": "1 tấn 4 tạ = 14 tạ"
+   },
+   {
+    "label": "Số tạ cam đội Một thu hoạch được là:",
+    "expression": "(14 + 2) : 2 = 8 (tạ)"
+   },
+   {
+    "label": "Số tạ cam đội Hai thu hoạch được là:",
+    "expression": "(14 - 2) : 2 = 6 (tạ)"
+   }
+  ],
+  "checkNote": "8 + 6 = 14 (tạ) = 1 tấn 4 tạ và 8 - 6 = 2 (tạ).",
+  "finalAnswerText": "Đội Một: 8 tạ; Đội Hai: 6 tạ",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Đội Một",
+   "topParts": 4.5,
+   "bottomLabel": "Đội Hai",
+   "bottomParts": 3.3,
+   "totalLabel": "14 tạ",
+   "diffLabel": "2 tạ",
+   "topAskLabel": "? tạ",
+   "bottomAskLabel": "? tạ"
+  },
+  "answers": [
+   {
+    "label": "Đội Một",
+    "value": 8,
+    "unit": "tạ"
+   },
+   {
+    "label": "Đội Hai",
+    "value": 6,
+    "unit": "tạ"
+   }
+  ]
+ },
+ {
+  "id": "th-4",
+  "title": "Tuổi của hai anh em",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Tổng số tuổi của hai anh em là 24 tuổi. Anh hơn em 6 tuổi. Hỏi em bao nhiêu tuổi?",
+  "givenFacts": [
+   "Tổng số tuổi: 24 tuổi",
+   "Anh hơn em: 6 tuổi"
+  ],
+  "questionAsked": "Tìm tuổi của em (số bé).",
+  "hints": [
+   "Anh lớn tuổi hơn nên tuổi anh là số lớn, tuổi em là số bé.",
+   "Tuổi anh = (24 + 6) : 2; tuổi em = (24 - 6) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tuổi của em là:",
+    "expression": "(24 - 6) : 2 = 9 (tuổi)"
+   }
+  ],
+  "checkNote": "15 + 9 = 24 (tuổi) và 15 - 9 = 6 (tuổi).",
+  "finalAnswerText": "9 tuổi",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Anh",
+   "topParts": 4.5,
+   "bottomLabel": "Em",
+   "bottomParts": 2.7,
+   "totalLabel": "24 tuổi",
+   "diffLabel": "6 tuổi",
+   "topAskLabel": "? tuổi",
+   "bottomAskLabel": "? tuổi"
+  },
+  "answers": [
+   {
+    "label": "Tuổi của em",
+    "value": 9,
+    "unit": "tuổi"
+   }
+  ]
+ },
+ {
+  "id": "th-5",
+  "title": "Hai lớp 4A và 4B quyên góp sách",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai lớp 4A và 4B quyên góp được tất cả 86 quyển sách. Lớp 4A quyên góp nhiều hơn lớp 4B 12 quyển. Hỏi mỗi lớp quyên góp được bao nhiêu quyển sách?",
+  "givenFacts": [
+   "Tổng số sách: 86 quyển",
+   "Lớp 4A nhiều hơn lớp 4B: 12 quyển"
+  ],
+  "questionAsked": "Tìm số quyển sách mỗi lớp quyên góp được.",
+  "hints": [
+   "Lớp 4A là số lớn, lớp 4B là số bé.",
+   "Lớp 4A = (86 + 12) : 2; lớp 4B = (86 - 12) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số quyển sách lớp 4A quyên góp được là:",
+    "expression": "(86 + 12) : 2 = 49 (quyển)"
+   },
+   {
+    "label": "Số quyển sách lớp 4B quyên góp được là:",
+    "expression": "(86 - 12) : 2 = 37 (quyển)"
+   }
+  ],
+  "checkNote": "49 + 37 = 86 (quyển) và 49 - 37 = 12 (quyển).",
+  "finalAnswerText": "Lớp 4A: 49 quyển; Lớp 4B: 37 quyển",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Lớp 4A",
+   "topParts": 4.5,
+   "bottomLabel": "Lớp 4B",
+   "bottomParts": 3.4,
+   "totalLabel": "86 quyển",
+   "diffLabel": "12 quyển",
+   "topAskLabel": "? quyển",
+   "bottomAskLabel": "? quyển"
+  },
+  "answers": [
+   {
+    "label": "Lớp 4A",
+    "value": 49,
+    "unit": "quyển"
+   },
+   {
+    "label": "Lớp 4B",
+    "value": 37,
+    "unit": "quyển"
+   }
+  ]
+ },
+ {
+  "id": "th-6",
+  "title": "Hai kho chứa gạo",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai kho chứa tất cả 1 250 kg gạo. Kho thứ nhất chứa nhiều hơn kho thứ hai 150 kg gạo. Hỏi mỗi kho chứa bao nhiêu ki-lô-gam gạo?",
+  "givenFacts": [
+   "Tổng số gạo: 1 250 kg",
+   "Kho thứ nhất hơn kho thứ hai: 150 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam gạo mỗi kho chứa.",
+  "hints": [
+   "Kho thứ nhất là số lớn, kho thứ hai là số bé.",
+   "Kho thứ nhất = (1 250 + 150) : 2; kho thứ hai = (1 250 - 150) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam gạo kho thứ nhất chứa là:",
+    "expression": "(1 250 + 150) : 2 = 700 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo kho thứ hai chứa là:",
+    "expression": "(1 250 - 150) : 2 = 550 (kg)"
+   }
+  ],
+  "checkNote": "700 + 550 = 1 250 (kg) và 700 - 550 = 150 (kg).",
+  "finalAnswerText": "Kho thứ nhất: 700 kg; Kho thứ hai: 550 kg",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Kho thứ nhất",
+   "topParts": 4.5,
+   "bottomLabel": "Kho thứ hai",
+   "bottomParts": 3.5,
+   "totalLabel": "1 250 kg",
+   "diffLabel": "150 kg",
+   "topAskLabel": "? kg",
+   "bottomAskLabel": "? kg"
+  },
+  "answers": [
+   {
+    "label": "Kho thứ nhất",
+    "value": 700,
+    "unit": "kg"
+   },
+   {
+    "label": "Kho thứ hai",
+    "value": 550,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "th-7",
+  "title": "Chu vi hình chữ nhật",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Một hình chữ nhật có chu vi 96 cm, chiều dài hơn chiều rộng 12 cm. Tính chiều dài và chiều rộng của hình chữ nhật đó.",
+  "givenFacts": [
+   "Chu vi: 96 cm",
+   "Chiều dài hơn chiều rộng: 12 cm"
+  ],
+  "questionAsked": "Tìm chiều dài và chiều rộng hình chữ nhật.",
+  "hints": [
+   "Bước 1: Tìm nửa chu vi (chính là Tổng chiều dài và chiều rộng): 96 : 2.",
+   "Bước 2: Áp dụng công thức Tổng – Hiệu với Tổng = 48 cm và Hiệu = 12 cm."
+  ],
+  "solutionItems": [
+   {
+    "label": "Nửa chu vi hình chữ nhật là:",
+    "expression": "96 : 2 = 48 (cm)"
+   },
+   {
+    "label": "Chiều dài hình chữ nhật là:",
+    "expression": "(48 + 12) : 2 = 30 (cm)"
+   },
+   {
+    "label": "Chiều rộng hình chữ nhật là:",
+    "expression": "(48 - 12) : 2 = 18 (cm)"
+   }
+  ],
+  "checkNote": "(30 + 18) × 2 = 96 (cm) và 30 - 18 = 12 (cm).",
+  "finalAnswerText": "Chiều dài: 30 cm; Chiều rộng: 18 cm",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Chiều dài",
+   "topParts": 4.5,
+   "bottomLabel": "Chiều rộng",
+   "bottomParts": 2.8,
+   "totalLabel": "48 cm",
+   "diffLabel": "12 cm",
+   "topAskLabel": "? cm",
+   "bottomAskLabel": "? cm"
+  },
+  "answers": [
+   {
+    "label": "Chiều dài",
+    "value": 30,
+    "unit": "cm"
+   },
+   {
+    "label": "Chiều rộng",
+    "value": 18,
+    "unit": "cm"
+   }
+  ]
+ },
+ {
+  "id": "th-8",
+  "title": "Hai đội trồng cây",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai đội trồng cây trồng được tất cả 450 cây. Đội Một trồng nhiều hơn đội Hai 70 cây. Hỏi đội Một trồng được bao nhiêu cây?",
+  "givenFacts": [
+   "Tổng số cây: 450 cây",
+   "Đội Một hơn đội Hai: 70 cây"
+  ],
+  "questionAsked": "Tìm số cây đội Một trồng được (số lớn).",
+  "hints": [
+   "Đội Một là số lớn, đội Hai là số bé.",
+   "Đội Một = (450 + 70) : 2; đội Hai = (450 - 70) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số cây đội Một trồng được là:",
+    "expression": "(450 + 70) : 2 = 260 (cây)"
+   }
+  ],
+  "checkNote": "260 + 190 = 450 (cây) và 260 - 190 = 70 (cây).",
+  "finalAnswerText": "260 cây",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Đội Một",
+   "topParts": 4.5,
+   "bottomLabel": "Đội Hai",
+   "bottomParts": 3.3,
+   "totalLabel": "450 cây",
+   "diffLabel": "70 cây",
+   "topAskLabel": "? cây",
+   "bottomAskLabel": "? cây"
+  },
+  "answers": [
+   {
+    "label": "Số cây đội Một",
+    "value": 260,
+    "unit": "cây"
+   }
+  ]
+ },
+ {
+  "id": "th-9",
+  "title": "Số học sinh hai lớp 4A và 4B",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Tổng số học sinh của hai lớp là 78 em. Lớp 4A ít hơn lớp 4B 4 em. Hỏi mỗi lớp có bao nhiêu học sinh?",
+  "givenFacts": [
+   "Tổng số học sinh: 78 em",
+   "Lớp 4A ít hơn lớp 4B: 4 em"
+  ],
+  "questionAsked": "Tìm số học sinh mỗi lớp.",
+  "hints": [
+   "Lớp 4A ít hơn lớp 4B nên lớp 4A là số bé, lớp 4B là số lớn.",
+   "Lớp 4A = (78 - 4) : 2; lớp 4B = (78 + 4) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số học sinh lớp 4A có là:",
+    "expression": "(78 - 4) : 2 = 37 (học sinh)"
+   },
+   {
+    "label": "Số học sinh lớp 4B có là:",
+    "expression": "(78 + 4) : 2 = 41 (học sinh)"
+   }
+  ],
+  "checkNote": "37 + 41 = 78 (học sinh) và 41 - 37 = 4 (học sinh).",
+  "finalAnswerText": "Lớp 4A: 37 học sinh; Lớp 4B: 41 học sinh",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Lớp 4A",
+   "topParts": 3.4,
+   "bottomLabel": "Lớp 4B",
+   "bottomParts": 4.5,
+   "totalLabel": "78 học sinh",
+   "diffLabel": "4 học sinh",
+   "topAskLabel": "? học sinh",
+   "bottomAskLabel": "? học sinh"
+  },
+  "answers": [
+   {
+    "label": "Lớp 4A",
+    "value": 37,
+    "unit": "học sinh"
+   },
+   {
+    "label": "Lớp 4B",
+    "value": 41,
+    "unit": "học sinh"
+   }
+  ]
+ },
+ {
+  "id": "th-10",
+  "title": "Hai thửa ruộng thu hoạch thóc",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai thửa ruộng thu hoạch được tất cả 3 600 kg thóc. Thửa ruộng thứ nhất thu hoạch nhiều hơn thửa ruộng thứ hai 400 kg. Hỏi thửa thứ hai thu hoạch được bao nhiêu ki-lô-gam thóc?",
+  "givenFacts": [
+   "Tổng số thóc: 3 600 kg",
+   "Thửa thứ nhất hơn thửa thứ hai: 400 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam thóc của thửa thứ hai (số bé).",
+  "hints": [
+   "Thửa thứ nhất là số lớn, thửa thứ hai là số bé.",
+   "Thửa thứ nhất = (3 600 + 400) : 2; thửa thứ hai = (3 600 - 400) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam thóc thửa ruộng thứ hai thu hoạch được là:",
+    "expression": "(3 600 - 400) : 2 = 1 600 (kg)"
+   }
+  ],
+  "checkNote": "2 000 + 1 600 = 3 600 (kg) và 2 000 - 1 600 = 400 (kg).",
+  "finalAnswerText": "1 600 kg",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Thửa 1",
+   "topParts": 4.5,
+   "bottomLabel": "Thửa 2",
+   "bottomParts": 3.6,
+   "totalLabel": "3 600 kg",
+   "diffLabel": "400 kg",
+   "topAskLabel": "? kg",
+   "bottomAskLabel": "? kg"
+  },
+  "answers": [
+   {
+    "label": "Số thóc thửa thứ hai",
+    "value": 1600,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "th-11",
+  "title": "Hai cửa hàng bán cam",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai cửa hàng bán được tất cả 1 850 kg cam. Cửa hàng thứ nhất bán ít hơn cửa hàng thứ hai 250 kg. Hỏi mỗi cửa hàng bán được bao nhiêu ki-lô-gam cam?",
+  "givenFacts": [
+   "Tổng số cam: 1 850 kg",
+   "Cửa hàng thứ nhất ít hơn thứ hai: 250 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam cam mỗi cửa hàng bán được.",
+  "hints": [
+   "Cửa hàng thứ nhất là số bé, cửa hàng thứ hai là số lớn.",
+   "Cửa hàng thứ nhất = (1 850 - 250) : 2; cửa hàng thứ hai = (1 850 + 250) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam cam cửa hàng thứ nhất bán được là:",
+    "expression": "(1 850 - 250) : 2 = 800 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam cam cửa hàng thứ hai bán được là:",
+    "expression": "(1 850 + 250) : 2 = 1 050 (kg)"
+   }
+  ],
+  "checkNote": "800 + 1 050 = 1 850 (kg) và 1 050 - 800 = 250 (kg).",
+  "finalAnswerText": "Cửa hàng 1: 800 kg; Cửa hàng 2: 1 050 kg",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Cửa hàng 1",
+   "topParts": 3.3,
+   "bottomLabel": "Cửa hàng 2",
+   "bottomParts": 4.5,
+   "totalLabel": "1 850 kg",
+   "diffLabel": "250 kg",
+   "topAskLabel": "? kg",
+   "bottomAskLabel": "? kg"
+  },
+  "answers": [
+   {
+    "label": "Cửa hàng 1",
+    "value": 800,
+    "unit": "kg"
+   },
+   {
+    "label": "Cửa hàng 2",
+    "value": 1050,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "th-12",
+  "title": "Tìm hai số biết tổng và hiệu",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai số có tổng là 1 456 và hiệu là 328. Tìm hai số đó.",
+  "givenFacts": [
+   "Tổng: 1 456",
+   "Hiệu: 328"
+  ],
+  "questionAsked": "Tìm số lớn và số bé.",
+  "hints": [
+   "Số lớn = (Tổng + Hiệu) : 2 = (1 456 + 328) : 2.",
+   "Số bé = (Tổng - Hiệu) : 2 = (1 456 - 328) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số lớn là:",
+    "expression": "(1 456 + 328) : 2 = 892"
+   },
+   {
+    "label": "Số bé là:",
+    "expression": "(1 456 - 328) : 2 = 564"
+   }
+  ],
+  "checkNote": "892 + 564 = 1 456 và 892 - 564 = 328.",
+  "finalAnswerText": "Số lớn: 892; Số bé: 564",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Số lớn",
+   "topParts": 4.5,
+   "bottomLabel": "Số bé",
+   "bottomParts": 2.9,
+   "totalLabel": "1 456",
+   "diffLabel": "328",
+   "topAskLabel": "?",
+   "bottomAskLabel": "?"
+  },
+  "answers": [
+   {
+    "label": "Số lớn",
+    "value": 892,
+    "unit": ""
+   },
+   {
+    "label": "Số bé",
+    "value": 564,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "th-13",
+  "title": "Nửa chu vi mảnh vườn hình chữ nhật",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Một mảnh vườn hình chữ nhật có nửa chu vi là 120 m. Chiều dài hơn chiều rộng 20 m. Tính chiều dài của mảnh vườn.",
+  "givenFacts": [
+   "Nửa chu vi (Tổng): 120 m",
+   "Chiều dài hơn chiều rộng (Hiệu): 20 m"
+  ],
+  "questionAsked": "Tìm chiều dài mảnh vườn (số lớn).",
+  "hints": [
+   "Nửa chu vi chính là tổng của chiều dài và chiều rộng (120 m).",
+   "Chiều dài = (120 + 20) : 2; chiều rộng = (120 - 20) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Chiều dài mảnh vườn là:",
+    "expression": "(120 + 20) : 2 = 70 (m)"
+   }
+  ],
+  "checkNote": "70 + 50 = 120 (m) và 70 - 50 = 20 (m).",
+  "finalAnswerText": "70 m",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Chiều dài",
+   "topParts": 4.5,
+   "bottomLabel": "Chiều rộng",
+   "bottomParts": 3.2,
+   "totalLabel": "120 m",
+   "diffLabel": "20 m",
+   "topAskLabel": "? m",
+   "bottomAskLabel": "? m"
+  },
+  "answers": [
+   {
+    "label": "Chiều dài",
+    "value": 70,
+    "unit": "m"
+   }
+  ]
+ },
+ {
+  "id": "tbc-1",
+  "title": "Số ngôi sao thi đua",
+  "category": "trung-binh-cong",
+  "difficulty": "easy",
+  "prompt": "Ba tổ của lớp 4/14 lần lượt đạt được 14 ngôi sao, 18 ngôi sao và 16 ngôi sao. Hỏi trung bình mỗi tổ đạt được bao nhiêu ngôi sao?",
+  "givenFacts": [
+   "Tổ 1: 14 ngôi sao",
+   "Tổ 2: 18 ngôi sao",
+   "Tổ 3: 16 ngôi sao"
+  ],
+  "questionAsked": "Tính trung bình mỗi tổ đạt bao nhiêu ngôi sao.",
+  "hints": [
+   "Tìm tổng số ngôi sao của cả 3 tổ trước.",
+   "Sau đó lấy tổng chia cho 3 (vì có 3 tổ)."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số ngôi sao của cả ba tổ là:",
+    "expression": "14 + 18 + 16 = 48 (ngôi sao)"
+   },
+   {
+    "label": "Trung bình mỗi tổ đạt được số ngôi sao là:",
+    "expression": "48 : 3 = 16 (ngôi sao)"
+   }
+  ],
+  "checkNote": "16 × 3 = 48 (ngôi sao), bằng 14 + 18 + 16.",
+  "finalAnswerText": "16 ngôi sao",
+  "barModel": {
+   "type": "average",
+   "topLabel": "Tổng 3 tổ",
+   "topParts": 6,
+   "bottomLabel": "Mỗi tổ",
+   "bottomParts": 2,
+   "totalLabel": "48 ngôi sao",
+   "bottomAskLabel": "? ngôi sao"
+  },
+  "answers": [
+   {
+    "label": "Trung bình mỗi tổ",
+    "value": 16,
+    "unit": "ngôi sao"
+   }
+  ]
+ },
+ {
+  "id": "tbc-2",
+  "title": "Quãng đường đạp xe",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Trong 4 ngày, trung bình mỗi ngày chú Hùng đi được 25 km. Biết 3 ngày đầu chú lần lượt đi được 20 km, 28 km và 22 km. Hỏi ngày thứ tư chú đi được bao nhiêu ki-lô-mét?",
+  "givenFacts": [
+   "Trung bình 4 ngày: 25 km/ngày",
+   "3 ngày đầu: 20 km, 28 km, 22 km"
+  ],
+  "questionAsked": "Tìm quãng đường ngày thứ tư.",
+  "hints": [
+   "Đây là bài toán ngược của trung bình cộng: trước tiên hãy tìm tổng quãng đường cả 4 ngày.",
+   "Tổng 4 ngày = 25 × 4 = 100 (km).",
+   "Trừ đi tổng 3 ngày đầu (20 + 28 + 22) sẽ ra ngày thứ tư."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng quãng đường chú Hùng đi trong 4 ngày là:",
+    "expression": "25 × 4 = 100 (km)"
+   },
+   {
+    "label": "Tổng quãng đường chú đi trong 3 ngày đầu là:",
+    "expression": "20 + 28 + 22 = 70 (km)"
+   },
+   {
+    "label": "Ngày thứ tư chú Hùng đi được số ki-lô-mét là:",
+    "expression": "100 - 70 = 30 (km)"
+   }
+  ],
+  "checkNote": "(20 + 28 + 22 + 30) : 4 = 100 : 4 = 25 (km).",
+  "finalAnswerText": "30 km",
+  "answers": [
+   {
+    "label": "Ngày thứ tư",
+    "value": 30,
+    "unit": "km"
+   }
+  ]
+ },
+ {
+  "id": "tbc-3",
+  "title": "Điểm kiểm tra của Lan",
+  "category": "trung-binh-cong",
+  "difficulty": "advanced",
+  "prompt": "Lan đã có điểm 3 bài kiểm tra Toán là 8, 9 và 7. Để điểm trung bình cả 4 bài kiểm tra đạt 8 điểm thì bài thứ tư Lan cần đạt mấy điểm?",
+  "givenFacts": [
+   "Điểm 3 bài đầu: 8, 9, 7",
+   "Trung bình mong muốn của 4 bài: 8 điểm"
+  ],
+  "questionAsked": "Tìm điểm bài thứ tư.",
+  "hints": [
+   "Tổng điểm cần có của 4 bài kiểm tra là: 8 × 4 = 32 (điểm).",
+   "Cộng điểm 3 bài đã có rồi lấy 32 trừ đi tổng đó."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng điểm của 4 bài để trung bình đạt 8 là:",
+    "expression": "8 × 4 = 32 (điểm)"
+   },
+   {
+    "label": "Tổng điểm 3 bài đầu là:",
+    "expression": "8 + 9 + 7 = 24 (điểm)"
+   },
+   {
+    "label": "Bài thứ tư Lan cần đạt số điểm là:",
+    "expression": "32 - 24 = 8 (điểm)"
+   }
+  ],
+  "checkNote": "(8 + 9 + 7 + 8) : 4 = 32 : 4 = 8 (điểm).",
+  "finalAnswerText": "8 điểm",
+  "answers": [
+   {
+    "label": "Điểm bài thứ tư",
+    "value": 8,
+    "unit": "điểm"
+   }
+  ]
+ },
+ {
+  "id": "tbc-4",
+  "title": "Quyên góp vở của ba lớp",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Ba lớp 4A, 4B và 4C lần lượt quyên góp được 125 quyển vở, 145 quyển vở và 150 quyển vở. Hỏi trung bình mỗi lớp quyên góp được bao nhiêu quyển vở?",
+  "givenFacts": [
+   "Lớp 4A: 125 quyển",
+   "Lớp 4B: 145 quyển",
+   "Lớp 4C: 150 quyển"
+  ],
+  "questionAsked": "Tìm trung bình mỗi lớp quyên góp được bao nhiêu quyển vở.",
+  "hints": [
+   "Tìm tổng số vở cả ba lớp quyên góp được.",
+   "Lấy tổng vừa tìm được chia cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số quyển vở cả ba lớp quyên góp được là:",
+    "expression": "125 + 145 + 150 = 420 (quyển)"
+   },
+   {
+    "label": "Trung bình mỗi lớp quyên góp được số quyển vở là:",
+    "expression": "420 : 3 = 140 (quyển)"
+   }
+  ],
+  "checkNote": "140 × 3 = 420 (quyển), bằng 125 + 145 + 150.",
+  "finalAnswerText": "140 quyển vở",
+  "answers": [
+   {
+    "label": "Trung bình mỗi lớp",
+    "value": 140,
+    "unit": "quyển vở"
+   }
+  ]
+ },
+ {
+  "id": "tbc-5",
+  "title": "Trung bình gạo bán mỗi ngày",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một cửa hàng bán được 125 kg gạo trong ngày thứ nhất, 145 kg gạo trong ngày thứ hai và 135 kg gạo trong ngày thứ ba. Hỏi trung bình mỗi ngày cửa hàng bán được bao nhiêu ki-lô-gam gạo?",
+  "givenFacts": [
+   "Ngày 1: 125 kg",
+   "Ngày 2: 145 kg",
+   "Ngày 3: 135 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam gạo trung bình mỗi ngày bán được.",
+  "hints": [
+   "Cộng số ki-lô-gam gạo của cả ba ngày.",
+   "Chia tổng đó cho 3 để ra trung bình mỗi ngày."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số ki-lô-gam gạo bán được trong ba ngày là:",
+    "expression": "125 + 145 + 135 = 405 (kg)"
+   },
+   {
+    "label": "Trung bình mỗi ngày cửa hàng bán được số ki-lô-gam gạo là:",
+    "expression": "405 : 3 = 135 (kg)"
+   }
+  ],
+  "checkNote": "135 × 3 = 405 (kg), bằng 125 + 145 + 135.",
+  "finalAnswerText": "135 kg",
+  "answers": [
+   {
+    "label": "Trung bình mỗi ngày",
+    "value": 135,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "tbc-6",
+  "title": "Sửa đường trong ba ngày",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một đội công nhân sửa đường trong ba ngày lần lượt được 125 m, 140 m và 155 m. Hỏi trung bình mỗi ngày đội công nhân sửa được bao nhiêu mét đường?",
+  "givenFacts": [
+   "Ngày 1: 125 m",
+   "Ngày 2: 140 m",
+   "Ngày 3: 155 m"
+  ],
+  "questionAsked": "Tìm số mét đường trung bình mỗi ngày đội sửa được.",
+  "hints": [
+   "Tìm tổng số mét đường sửa được trong cả ba ngày.",
+   "Lấy tổng đó chia cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số mét đường đội công nhân sửa được trong ba ngày là:",
+    "expression": "125 + 140 + 155 = 420 (m)"
+   },
+   {
+    "label": "Trung bình mỗi ngày đội công nhân sửa được số mét đường là:",
+    "expression": "420 : 3 = 140 (m)"
+   }
+  ],
+  "checkNote": "140 × 3 = 420 (m), bằng 125 + 140 + 155.",
+  "finalAnswerText": "140 m",
+  "answers": [
+   {
+    "label": "Trung bình mỗi ngày",
+    "value": 140,
+    "unit": "m"
+   }
+  ]
+ },
+ {
+  "id": "tbc-7",
+  "title": "Số trang sách đọc trung bình",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một học sinh đọc sách trong bốn ngày, mỗi ngày lần lượt đọc được 25 trang, 30 trang, 35 trang và 38 trang. Hỏi trung bình mỗi ngày học sinh đó đọc được bao nhiêu trang sách?",
+  "givenFacts": [
+   "4 ngày lần lượt: 25, 30, 35 và 38 trang"
+  ],
+  "questionAsked": "Tìm trung bình mỗi ngày đọc được bao nhiêu trang sách.",
+  "hints": [
+   "Cộng số trang sách của cả 4 ngày.",
+   "Chia tổng đó cho 4 (vì có 4 ngày)."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số trang sách đọc được trong bốn ngày là:",
+    "expression": "25 + 30 + 35 + 38 = 128 (trang)"
+   },
+   {
+    "label": "Trung bình mỗi ngày học sinh đó đọc được số trang sách là:",
+    "expression": "128 : 4 = 32 (trang)"
+   }
+  ],
+  "checkNote": "32 × 4 = 128 (trang), bằng 25 + 30 + 35 + 38.",
+  "finalAnswerText": "32 trang sách",
+  "answers": [
+   {
+    "label": "Trung bình mỗi ngày",
+    "value": 32,
+    "unit": "trang sách"
+   }
+  ]
+ },
+ {
+  "id": "tbc-8",
+  "title": "Thu hoạch cam hai tuần",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một trang trại thu hoạch được 3 250 kg cam trong tuần thứ nhất và 3 450 kg cam trong tuần thứ hai. Hỏi trung bình mỗi tuần trang trại thu hoạch được bao nhiêu ki-lô-gam cam?",
+  "givenFacts": [
+   "Tuần 1: 3 250 kg cam",
+   "Tuần 2: 3 450 kg cam"
+  ],
+  "questionAsked": "Tìm trung bình mỗi tuần thu hoạch bao nhiêu ki-lô-gam cam.",
+  "hints": [
+   "Tìm tổng số cam thu hoạch trong 2 tuần.",
+   "Lấy tổng đó chia cho 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số ki-lô-gam cam thu hoạch được trong hai tuần là:",
+    "expression": "3 250 + 3 450 = 6 700 (kg)"
+   },
+   {
+    "label": "Trung bình mỗi tuần trang trại thu hoạch được số ki-lô-gam cam là:",
+    "expression": "6 700 : 2 = 3 350 (kg)"
+   }
+  ],
+  "checkNote": "3 350 × 2 = 6 700 (kg), bằng 3 250 + 3 450.",
+  "finalAnswerText": "3 350 kg",
+  "answers": [
+   {
+    "label": "Trung bình mỗi tuần",
+    "value": 3350,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "tbc-9",
+  "title": "Ba đội trồng cây",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Ba đội trồng cây lần lượt trồng được 245 cây, 265 cây và 285 cây. Hỏi trung bình mỗi đội trồng được bao nhiêu cây?",
+  "givenFacts": [
+   "Đội 1: 245 cây",
+   "Đội 2: 265 cây",
+   "Đội 3: 285 cây"
+  ],
+  "questionAsked": "Tìm trung bình mỗi đội trồng được bao nhiêu cây.",
+  "hints": [
+   "Cộng số cây của cả ba đội lại.",
+   "Chia tổng đó cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số cây cả ba đội trồng được là:",
+    "expression": "245 + 265 + 285 = 795 (cây)"
+   },
+   {
+    "label": "Trung bình mỗi đội trồng được số cây là:",
+    "expression": "795 : 3 = 265 (cây)"
+   }
+  ],
+  "checkNote": "265 × 3 = 795 (cây), bằng 245 + 265 + 285.",
+  "finalAnswerText": "265 cây",
+  "answers": [
+   {
+    "label": "Trung bình mỗi đội",
+    "value": 265,
+    "unit": "cây"
+   }
+  ]
+ },
+ {
+  "id": "tbc-10",
+  "title": "Quãng đường ô tô đi trung bình",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một xe ô tô đi trong ba giờ, giờ thứ nhất đi được 45 km, giờ thứ hai đi được 52 km, giờ thứ ba đi được 47 km. Hỏi trung bình mỗi giờ ô tô đi được bao nhiêu ki-lô-mét?",
+  "givenFacts": [
+   "Giờ 1: 45 km",
+   "Giờ 2: 52 km",
+   "Giờ 3: 47 km"
+  ],
+  "questionAsked": "Tìm trung bình mỗi giờ ô tô đi được bao nhiêu ki-lô-mét.",
+  "hints": [
+   "Tìm tổng quãng đường ô tô đi trong ba giờ.",
+   "Lấy tổng đó chia cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng quãng đường ô tô đi trong ba giờ là:",
+    "expression": "45 + 52 + 47 = 144 (km)"
+   },
+   {
+    "label": "Trung bình mỗi giờ ô tô đi được số ki-lô-mét là:",
+    "expression": "144 : 3 = 48 (km)"
+   }
+  ],
+  "checkNote": "48 × 3 = 144 (km), bằng 45 + 52 + 47.",
+  "finalAnswerText": "48 km",
+  "answers": [
+   {
+    "label": "Trung bình mỗi giờ",
+    "value": 48,
+    "unit": "km"
+   }
+  ]
+ },
+ {
+  "id": "tbc-11",
+  "title": "Tìm số học sinh lớp 4B",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Trung bình cộng số học sinh của hai lớp 4A và 4B là 38 học sinh. Lớp 4A có 35 học sinh. Hỏi lớp 4B có bao nhiêu học sinh?",
+  "givenFacts": [
+   "Trung bình cộng của 2 lớp: 38 học sinh",
+   "Lớp 4A: 35 học sinh"
+  ],
+  "questionAsked": "Tìm số học sinh của lớp 4B.",
+  "hints": [
+   "Bài toán ngược: tìm tổng số học sinh của cả 2 lớp bằng 38 × 2.",
+   "Trừ đi số học sinh lớp 4A để ra lớp 4B."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số học sinh của cả hai lớp là:",
+    "expression": "38 × 2 = 76 (học sinh)"
+   },
+   {
+    "label": "Số học sinh lớp 4B có là:",
+    "expression": "76 - 35 = 41 (học sinh)"
+   }
+  ],
+  "checkNote": "(35 + 41) : 2 = 76 : 2 = 38 (học sinh).",
+  "finalAnswerText": "41 học sinh",
+  "answers": [
+   {
+    "label": "Số học sinh lớp 4B",
+    "value": 41,
+    "unit": "học sinh"
+   }
+  ]
+ },
+ {
+  "id": "tbc-12",
+  "title": "Tìm số thứ ba khi biết trung bình cộng",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Trung bình cộng của ba số là 125. Biết số thứ nhất là 110, số thứ hai là 130. Tìm số thứ ba.",
+  "givenFacts": [
+   "Trung bình cộng của 3 số: 125",
+   "Số thứ nhất: 110; số thứ hai: 130"
+  ],
+  "questionAsked": "Tìm số thứ ba.",
+  "hints": [
+   "Tổng của ba số là 125 × 3.",
+   "Tính tổng hai số đầu rồi lấy tổng ba số trừ đi."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng của ba số là:",
+    "expression": "125 × 3 = 375"
+   },
+   {
+    "label": "Tổng của số thứ nhất và số thứ hai là:",
+    "expression": "110 + 130 = 240"
+   },
+   {
+    "label": "Số thứ ba là:",
+    "expression": "375 - 240 = 135"
+   }
+  ],
+  "checkNote": "(110 + 130 + 135) : 3 = 375 : 3 = 125.",
+  "finalAnswerText": "135",
+  "answers": [
+   {
+    "label": "Số thứ ba",
+    "value": 135,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "tbc-13",
+  "title": "Số gạo bán ngày thứ tư",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một cửa hàng bán gạo trong bốn ngày. Trung bình mỗi ngày cửa hàng bán được 250 kg gạo. Biết ba ngày đầu lần lượt bán được 230 kg, 245 kg và 260 kg. Hỏi ngày thứ tư cửa hàng bán được bao nhiêu ki-lô-gam gạo?",
+  "givenFacts": [
+   "Trung bình 4 ngày: 250 kg/ngày",
+   "3 ngày đầu: 230 kg, 245 kg và 260 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam gạo ngày thứ tư bán được.",
+  "hints": [
+   "Bước 1: Tìm tổng số gạo bán trong cả 4 ngày (250 × 4).",
+   "Bước 2: Tìm tổng số gạo bán trong 3 ngày đầu.",
+   "Bước 3: Lấy tổng 4 ngày trừ đi tổng 3 ngày đầu."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số ki-lô-gam gạo cửa hàng bán được trong bốn ngày là:",
+    "expression": "250 × 4 = 1 000 (kg)"
+   },
+   {
+    "label": "Tổng số ki-lô-gam gạo bán được trong ba ngày đầu là:",
+    "expression": "230 + 245 + 260 = 735 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo ngày thứ tư cửa hàng bán được là:",
+    "expression": "1 000 - 735 = 265 (kg)"
+   }
+  ],
+  "checkNote": "(230 + 245 + 260 + 265) : 4 = 1 000 : 4 = 250 (kg).",
+  "finalAnswerText": "265 kg",
+  "answers": [
+   {
+    "label": "Số gạo ngày thứ tư",
+    "value": 265,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "bbt-14",
+  "title": "Mua bút bi và thước kẻ",
+  "category": "ba-buoc-tinh",
+  "difficulty": "easy",
+  "prompt": "Minh mua 5 chiếc bút bi, mỗi chiếc giá 6 000 đồng và 4 cái thước kẻ, mỗi cái giá 7 000 đồng. Hỏi Minh phải trả tất cả bao nhiêu tiền?",
+  "givenFacts": [
+   "5 chiếc bút bi, mỗi chiếc 6 000 đồng",
+   "4 cái thước kẻ, mỗi cái 7 000 đồng"
+  ],
+  "questionAsked": "Tính tổng số tiền Minh phải trả.",
+  "hints": [
+   "Bước 1: Tính số tiền mua 5 chiếc bút bi.",
+   "Bước 2: Tính số tiền mua 4 cái thước kẻ.",
+   "Bước 3: Cộng hai số tiền vừa tìm được."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tiền Minh mua 5 chiếc bút bi là:",
+    "expression": "6 000 × 5 = 30 000 (đồng)"
+   },
+   {
+    "label": "Số tiền Minh mua 4 cái thước kẻ là:",
+    "expression": "7 000 × 4 = 28 000 (đồng)"
+   },
+   {
+    "label": "Số tiền Minh phải trả tất cả là:",
+    "expression": "30 000 + 28 000 = 58 000 (đồng)"
+   }
+  ],
+  "checkNote": "58 000 - 28 000 = 30 000 (đồng); 30 000 : 5 = 6 000 (đồng).",
+  "finalAnswerText": "58 000 đồng",
+  "answers": [
+   {
+    "label": "Tổng số tiền Minh phải trả",
+    "value": 58000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "bbt-15",
+  "title": "Mua sữa và bánh ở siêu thị",
+  "category": "ba-buoc-tinh",
+  "difficulty": "easy",
+  "prompt": "Mẹ mua 3 hộp sữa, mỗi hộp giá 12 000 đồng và 1 hộp bánh giá 24 000 đồng. Mẹ đưa cho cô thu ngân 100 000 đồng. Hỏi cô thu ngân phải trả lại mẹ bao nhiêu tiền?",
+  "givenFacts": [
+   "3 hộp sữa, mỗi hộp 12 000 đồng",
+   "1 hộp bánh giá 24 000 đồng",
+   "Mẹ đưa: 100 000 đồng"
+  ],
+  "questionAsked": "Tìm số tiền cô thu ngân trả lại mẹ.",
+  "hints": [
+   "Bước 1: Tìm số tiền mua 3 hộp sữa.",
+   "Bước 2: Tìm tổng số tiền mua sữa và bánh.",
+   "Bước 3: Lấy 100 000 đồng trừ đi tổng tiền vừa tính."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tiền mẹ mua 3 hộp sữa là:",
+    "expression": "12 000 × 3 = 36 000 (đồng)"
+   },
+   {
+    "label": "Tổng số tiền mẹ mua sữa và bánh là:",
+    "expression": "36 000 + 24 000 = 60 000 (đồng)"
+   },
+   {
+    "label": "Số tiền cô thu ngân phải trả lại mẹ là:",
+    "expression": "100 000 - 60 000 = 40 000 (đồng)"
+   }
+  ],
+  "checkNote": "60 000 + 40 000 = 100 000 (đồng).",
+  "finalAnswerText": "40 000 đồng",
+  "answers": [
+   {
+    "label": "Số tiền trả lại mẹ",
+    "value": 40000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "bbt-16",
+  "title": "Bán xi măng trong ba ngày",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một đại lý ngày thứ nhất bán được 1 350 bao xi măng, ngày thứ hai bán được nhiều hơn ngày thứ nhất 250 bao. Ngày thứ ba bán được ít hơn tổng số bao hai ngày đầu 1 150 bao. Hỏi cả ba ngày đại lý bán được bao nhiêu bao xi măng?",
+  "givenFacts": [
+   "Ngày thứ nhất: 1 350 bao",
+   "Ngày thứ hai nhiều hơn ngày thứ nhất: 250 bao",
+   "Ngày thứ ba ít hơn tổng hai ngày đầu: 1 150 bao"
+  ],
+  "questionAsked": "Tìm tổng số bao xi măng cả ba ngày bán được.",
+  "hints": [
+   "Bước 1: Tìm số bao bán ngày thứ hai (1 350 + 250).",
+   "Bước 2: Tìm tổng hai ngày đầu rồi trừ 1 150 để ra ngày thứ ba.",
+   "Bước 3: Cộng số bao cả ba ngày."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số bao xi măng ngày thứ hai bán được là:",
+    "expression": "1 350 + 250 = 1 600 (bao)"
+   },
+   {
+    "label": "Số bao xi măng ngày thứ ba bán được là:",
+    "expression": "(1 350 + 1 600) - 1 150 = 1 800 (bao)"
+   },
+   {
+    "label": "Số bao xi măng cả ba ngày đại lý bán được là:",
+    "expression": "1 350 + 1 600 + 1 800 = 4 750 (bao)"
+   }
+  ],
+  "checkNote": "1 350 + 1 600 = 2 950; 2 950 + 1 800 = 4 750 (bao).",
+  "finalAnswerText": "4 750 bao xi măng",
+  "answers": [
+   {
+    "label": "Tổng số bao xi măng cả ba ngày",
+    "value": 4750,
+    "unit": "bao xi măng"
+   }
+  ]
+ },
+ {
+  "id": "bbt-17",
+  "title": "Thu hoạch thanh long trong ba tuần",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một nhà vườn thu hoạch được 3 400 kg thanh long trong tuần thứ nhất. Tuần thứ hai thu hoạch nhiều hơn tuần thứ nhất 650 kg. Tuần thứ ba thu hoạch ít hơn tuần thứ hai 850 kg. Hỏi cả ba tuần nhà vườn thu hoạch được bao nhiêu ki-lô-gam thanh long?",
+  "givenFacts": [
+   "Tuần thứ nhất: 3 400 kg",
+   "Tuần thứ hai nhiều hơn tuần thứ nhất: 650 kg",
+   "Tuần thứ ba ít hơn tuần thứ hai: 850 kg"
+  ],
+  "questionAsked": "Tìm tổng số ki-lô-gam thanh long cả ba tuần thu hoạch được.",
+  "hints": [
+   "Bước 1: Tìm số ki-lô-gam thanh long tuần thứ hai.",
+   "Bước 2: Lấy tuần thứ hai trừ đi 850 để ra tuần thứ ba.",
+   "Bước 3: Cộng cả ba tuần lại."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam thanh long tuần thứ hai thu hoạch được là:",
+    "expression": "3 400 + 650 = 4 050 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam thanh long tuần thứ ba thu hoạch được là:",
+    "expression": "4 050 - 850 = 3 200 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam thanh long cả ba tuần thu hoạch được là:",
+    "expression": "3 400 + 4 050 + 3 200 = 10 650 (kg)"
+   }
+  ],
+  "checkNote": "3 400 + 4 050 = 7 450; 7 450 + 3 200 = 10 650 (kg).",
+  "finalAnswerText": "10 650 kg",
+  "answers": [
+   {
+    "label": "Tổng số thanh long cả ba tuần",
+    "value": 10650,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "bbt-18",
+  "title": "Bể nước của trường học",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Bể nước của trường học có 4 500 lít nước. Bác bảo vệ bơm thêm vào bể 2 150 lít nước. Trong ngày, buổi sáng trường dùng hết 1 420 lít nước và buổi chiều dùng hết 1 280 lít nước. Hỏi trong bể còn lại bao nhiêu lít nước?",
+  "givenFacts": [
+   "Ban đầu: 4 500 lít; bơm thêm: 2 150 lít",
+   "Buổi sáng dùng: 1 420 lít",
+   "Buổi chiều dùng: 1 280 lít"
+  ],
+  "questionAsked": "Tìm số lít nước còn lại trong bể.",
+  "hints": [
+   "Bước 1: Tìm tổng số nước sau khi bơm thêm.",
+   "Bước 2: Tìm tổng số nước đã dùng trong cả ngày.",
+   "Bước 3: Trừ đi số nước đã dùng."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số lít nước có trong bể sau khi bơm thêm là:",
+    "expression": "4 500 + 2 150 = 6 650 (lít)"
+   },
+   {
+    "label": "Tổng số lít nước đã dùng trong cả ngày là:",
+    "expression": "1 420 + 1 280 = 2 700 (lít)"
+   },
+   {
+    "label": "Số lít nước còn lại trong bể là:",
+    "expression": "6 650 - 2 700 = 3 950 (lít)"
+   }
+  ],
+  "checkNote": "3 950 + 2 700 = 6 650 (lít); 6 650 - 2 150 = 4 500 (lít).",
+  "finalAnswerText": "3 950 lít nước",
+  "answers": [
+   {
+    "label": "Số lít nước còn lại",
+    "value": 3950,
+    "unit": "lít nước"
+   }
+  ]
+ },
+ {
+  "id": "bbt-19",
+  "title": "Cửa hàng bán đường trắng",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một cửa hàng có 6 400 kg đường. Buổi sáng bán được 1 850 kg, buổi chiều bán được nhiều hơn buổi sáng 350 kg. Hỏi cửa hàng còn lại bao nhiêu ki-lô-gam đường?",
+  "givenFacts": [
+   "Ban đầu: 6 400 kg đường",
+   "Buổi sáng bán: 1 850 kg",
+   "Buổi chiều bán hơn buổi sáng: 350 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam đường còn lại.",
+  "hints": [
+   "Bước 1: Tìm số đường bán buổi chiều (1 850 + 350).",
+   "Bước 2: Tìm tổng số đường bán cả hai buổi.",
+   "Bước 3: Lấy 6 400 trừ đi tổng số đường đã bán."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam đường buổi chiều bán được là:",
+    "expression": "1 850 + 350 = 2 200 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam đường cả hai buổi bán được là:",
+    "expression": "1 850 + 2 200 = 4 050 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam đường cửa hàng còn lại là:",
+    "expression": "6 400 - 4 050 = 2 350 (kg)"
+   }
+  ],
+  "checkNote": "4 050 + 2 350 = 6 400 (kg).",
+  "finalAnswerText": "2 350 kg",
+  "answers": [
+   {
+    "label": "Số đường còn lại",
+    "value": 2350,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "bbt-20",
+  "title": "Trồng thêm cây cam và bưởi",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một vườn cây có 1 240 cây cam, số cây bưởi ít hơn số cây cam 380 cây. Vườn cây trồng thêm 150 cây cam và 200 cây bưởi nữa. Hỏi hiện nay vườn cây có tất cả bao nhiêu cây cam và bưởi?",
+  "givenFacts": [
+   "Lúc đầu: 1 240 cây cam",
+   "Bưởi ít hơn cam: 380 cây",
+   "Trồng thêm: 150 cây cam và 200 cây bưởi"
+  ],
+  "questionAsked": "Tìm tổng số cây cam và bưởi hiện nay.",
+  "hints": [
+   "Bước 1: Tìm số cây bưởi lúc đầu (1 240 - 380).",
+   "Bước 2: Tìm tổng số cây cam và bưởi lúc đầu.",
+   "Bước 3: Cộng thêm tổng số cây trồng mới (150 + 200)."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số cây bưởi lúc đầu là:",
+    "expression": "1 240 - 380 = 860 (cây)"
+   },
+   {
+    "label": "Tổng số cây cam và bưởi lúc đầu là:",
+    "expression": "1 240 + 860 = 2 100 (cây)"
+   },
+   {
+    "label": "Số cây cam và bưởi hiện nay có là:",
+    "expression": "2 100 + (150 + 200) = 2 450 (cây)"
+   }
+  ],
+  "checkNote": "Cam: 1 390 cây; bưởi: 1 060 cây; 1 390 + 1 060 = 2 450 (cây).",
+  "finalAnswerText": "2 450 cây",
+  "answers": [
+   {
+    "label": "Tổng số cây hiện nay",
+    "value": 2450,
+    "unit": "cây"
+   }
+  ]
+ },
+ {
+  "id": "bbt-21",
+  "title": "Đóng gói bánh kẹo ba xưởng",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Xưởng thứ nhất đóng gói được 3 200 hộp bánh. Xưởng thứ hai đóng gói được nhiều hơn xưởng thứ nhất 450 hộp. Xưởng thứ ba đóng gói được ít hơn xưởng thứ nhất 300 hộp. Hỏi cả ba xưởng đóng gói được bao nhiêu hộp bánh?",
+  "givenFacts": [
+   "Xưởng thứ nhất: 3 200 hộp",
+   "Xưởng thứ hai hơn thứ nhất: 450 hộp",
+   "Xưởng thứ ba kém thứ nhất: 300 hộp"
+  ],
+  "questionAsked": "Tìm tổng số hộp bánh cả ba xưởng đóng gói được.",
+  "hints": [
+   "Bước 1: Tìm số hộp bánh của xưởng thứ hai (3 200 + 450).",
+   "Bước 2: Tìm số hộp bánh của xưởng thứ ba (3 200 - 300).",
+   "Bước 3: Cộng số hộp bánh cả ba xưởng."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số hộp bánh xưởng thứ hai đóng gói được là:",
+    "expression": "3 200 + 450 = 3 650 (hộp)"
+   },
+   {
+    "label": "Số hộp bánh xưởng thứ ba đóng gói được là:",
+    "expression": "3 200 - 300 = 2 900 (hộp)"
+   },
+   {
+    "label": "Số hộp bánh cả ba xưởng đóng gói được là:",
+    "expression": "3 200 + 3 650 + 2 900 = 9 750 (hộp)"
+   }
+  ],
+  "checkNote": "3 200 + 3 650 = 6 850; 6 850 + 2 900 = 9 750 (hộp).",
+  "finalAnswerText": "9 750 hộp bánh",
+  "answers": [
+   {
+    "label": "Tổng số hộp bánh cả ba xưởng",
+    "value": 9750,
+    "unit": "hộp bánh"
+   }
+  ]
+ },
+ {
+  "id": "bbt-22",
+  "title": "Thu gom giấy vụn ba tổ",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Trong phong trào Kế hoạch nhỏ, tổ Một thu gom được 425 kg giấy vụn. Tổ Hai thu gom được nhiều hơn tổ Một 75 kg. Tổ Ba thu gom được ít hơn tổng số giấy vụn của hai tổ đầu 280 kg. Hỏi cả ba tổ thu gom được tất cả bao nhiêu ki-lô-gam giấy vụn?",
+  "givenFacts": [
+   "Tổ Một: 425 kg",
+   "Tổ Hai hơn tổ Một: 75 kg",
+   "Tổ Ba kém tổng hai tổ đầu: 280 kg"
+  ],
+  "questionAsked": "Tìm tổng số ki-lô-gam giấy vụn cả ba tổ thu gom được.",
+  "hints": [
+   "Bước 1: Tìm số giấy vụn tổ Hai (425 + 75).",
+   "Bước 2: Tìm tổng hai tổ đầu rồi trừ 280 để ra tổ Ba.",
+   "Bước 3: Cộng cả ba tổ."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam giấy vụn tổ Hai thu gom được là:",
+    "expression": "425 + 75 = 500 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam giấy vụn tổ Ba thu gom được là:",
+    "expression": "(425 + 500) - 280 = 645 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam giấy vụn cả ba tổ thu gom được là:",
+    "expression": "425 + 500 + 645 = 1 570 (kg)"
+   }
+  ],
+  "checkNote": "425 + 500 = 925; 925 + 645 = 1 570 (kg).",
+  "finalAnswerText": "1 570 kg",
+  "answers": [
+   {
+    "label": "Tổng số giấy vụn cả ba tổ",
+    "value": 1570,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "bbt-23",
+  "title": "Đào mương thủy lợi ba đợt",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Đội thủy lợi đào được 1 850 m mương trong đợt thứ nhất. Đợt thứ hai đào được ít hơn đợt thứ nhất 270 m. Đợt thứ ba đào được nhiều hơn đợt thứ hai 420 m. Hỏi cả ba đợt đội thủy lợi đào được bao nhiêu mét mương?",
+  "givenFacts": [
+   "Đợt thứ nhất: 1 850 m",
+   "Đợt thứ hai kém đợt thứ nhất: 270 m",
+   "Đợt thứ ba hơn đợt thứ hai: 420 m"
+  ],
+  "questionAsked": "Tìm tổng số mét mương cả ba đợt đào được.",
+  "hints": [
+   "Bước 1: Tìm số mét mương đợt thứ hai (1 850 - 270).",
+   "Bước 2: Lấy đợt thứ hai cộng 420 để ra đợt thứ ba.",
+   "Bước 3: Cộng cả ba đợt lại."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số mét mương đợt thứ hai đào được là:",
+    "expression": "1 850 - 270 = 1 580 (m)"
+   },
+   {
+    "label": "Số mét mương đợt thứ ba đào được là:",
+    "expression": "1 580 + 420 = 2 000 (m)"
+   },
+   {
+    "label": "Số mét mương cả ba đợt đội thủy lợi đào được là:",
+    "expression": "1 850 + 1 580 + 2 000 = 5 430 (m)"
+   }
+  ],
+  "checkNote": "1 850 + 1 580 = 3 430; 3 430 + 2 000 = 5 430 (m).",
+  "finalAnswerText": "5 430 m",
+  "answers": [
+   {
+    "label": "Tổng số mét mương cả ba đợt",
+    "value": 5430,
+    "unit": "m"
+   }
+  ]
+ },
+ {
+  "id": "bbt-24",
+  "title": "Xuất nhập gạo ở hai kho",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Kho A có 7 250 kg gạo và kho B có 5 450 kg gạo. Người ta nhập thêm 2 300 kg gạo rồi sau đó xuất đi 4 850 kg gạo. Hỏi cả hai kho còn lại tất cả bao nhiêu ki-lô-gam gạo?",
+  "givenFacts": [
+   "Kho A: 7 250 kg; kho B: 5 450 kg",
+   "Nhập thêm: 2 300 kg",
+   "Xuất đi: 4 850 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam gạo còn lại ở cả hai kho.",
+  "hints": [
+   "Bước 1: Tìm tổng số gạo ban đầu của hai kho.",
+   "Bước 2: Cộng thêm 2 300 kg gạo nhập về.",
+   "Bước 3: Trừ đi 4 850 kg gạo xuất đi."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số ki-lô-gam gạo ban đầu ở cả hai kho là:",
+    "expression": "7 250 + 5 450 = 12 700 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo sau khi nhập thêm là:",
+    "expression": "12 700 + 2 300 = 15 000 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo cả hai kho còn lại là:",
+    "expression": "15 000 - 4 850 = 10 150 (kg)"
+   }
+  ],
+  "checkNote": "10 150 + 4 850 = 15 000; 15 000 - 2 300 = 12 700 (kg).",
+  "finalAnswerText": "10 150 kg",
+  "answers": [
+   {
+    "label": "Số gạo còn lại",
+    "value": 10150,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "bbt-25",
+  "title": "Mua đồ dùng tặng góc đọc lớp",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Lớp 4/14 mua 5 hộp bút màu, mỗi hộp giá 26 000 đồng và 4 bộ truyện tranh, mỗi bộ giá 32 000 đồng để bổ sung góc học tập. Hỏi lớp 4/14 đã chi tất cả bao nhiêu tiền?",
+  "givenFacts": [
+   "5 hộp bút màu, mỗi hộp 26 000 đồng",
+   "4 bộ truyện tranh, mỗi bộ 32 000 đồng"
+  ],
+  "questionAsked": "Tính tổng số tiền lớp 4/14 đã chi.",
+  "hints": [
+   "Bước 1: Tìm số tiền mua 5 hộp bút màu.",
+   "Bước 2: Tìm số tiền mua 4 bộ truyện tranh.",
+   "Bước 3: Cộng hai khoản tiền lại."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tiền mua 5 hộp bút màu là:",
+    "expression": "26 000 × 5 = 130 000 (đồng)"
+   },
+   {
+    "label": "Số tiền mua 4 bộ truyện tranh là:",
+    "expression": "32 000 × 4 = 128 000 (đồng)"
+   },
+   {
+    "label": "Số tiền lớp 4/14 đã chi tất cả là:",
+    "expression": "130 000 + 128 000 = 258 000 (đồng)"
+   }
+  ],
+  "checkNote": "130 000 + 128 000 = 258 000 (đồng).",
+  "finalAnswerText": "258 000 đồng",
+  "answers": [
+   {
+    "label": "Tổng số tiền đã chi",
+    "value": 258000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "bbt-26",
+  "title": "Đóng sách vào thùng",
+  "category": "ba-buoc-tinh",
+  "difficulty": "easy",
+  "prompt": "Nhà trường xếp 12 thùng sách Toán, mỗi thùng có 25 quyển và 8 thùng sách Tiếng Việt, mỗi thùng có 30 quyển. Hỏi nhà trường có tất cả bao nhiêu quyển sách Toán và Tiếng Việt?",
+  "givenFacts": [
+   "12 thùng sách Toán, mỗi thùng 25 quyển",
+   "8 thùng sách Tiếng Việt, mỗi thùng 30 quyển"
+  ],
+  "questionAsked": "Tìm tổng số quyển sách Toán và Tiếng Việt.",
+  "hints": [
+   "Bước 1: Tìm số quyển sách Toán (25 × 12).",
+   "Bước 2: Tìm số quyển sách Tiếng Việt (30 × 8).",
+   "Bước 3: Cộng hai số vừa tìm được."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số quyển sách Toán là:",
+    "expression": "25 × 12 = 300 (quyển)"
+   },
+   {
+    "label": "Số quyển sách Tiếng Việt là:",
+    "expression": "30 × 8 = 240 (quyển)"
+   },
+   {
+    "label": "Tổng số quyển sách Toán và Tiếng Việt là:",
+    "expression": "300 + 240 = 540 (quyển)"
+   }
+  ],
+  "checkNote": "300 + 240 = 540 (quyển).",
+  "finalAnswerText": "540 quyển sách",
+  "answers": [
+   {
+    "label": "Tổng số quyển sách",
+    "value": 540,
+    "unit": "quyển sách"
+   }
+  ]
+ },
+ {
+  "id": "bbt-27",
+  "title": "Mua vé xem xiếc cả nhà",
+  "category": "ba-buoc-tinh",
+  "difficulty": "easy",
+  "prompt": "Bố mua 3 vé người lớn, mỗi vé giá 50 000 đồng và 4 vé trẻ em, mỗi vé giá 25 000 đồng để đi xem xiếc. Hỏi bố phải trả tất cả bao nhiêu tiền?",
+  "givenFacts": [
+   "3 vé người lớn, mỗi vé 50 000 đồng",
+   "4 vé trẻ em, mỗi vé 25 000 đồng"
+  ],
+  "questionAsked": "Tính tổng số tiền bố phải trả.",
+  "hints": [
+   "Bước 1: Tìm tiền mua 3 vé người lớn.",
+   "Bước 2: Tìm tiền mua 4 vé trẻ em.",
+   "Bước 3: Cộng hai khoản tiền vé."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tiền mua 3 vé người lớn là:",
+    "expression": "50 000 × 3 = 150 000 (đồng)"
+   },
+   {
+    "label": "Số tiền mua 4 vé trẻ em là:",
+    "expression": "25 000 × 4 = 100 000 (đồng)"
+   },
+   {
+    "label": "Số tiền bố phải trả tất cả là:",
+    "expression": "150 000 + 100 000 = 250 000 (đồng)"
+   }
+  ],
+  "checkNote": "150 000 + 100 000 = 250 000 (đồng).",
+  "finalAnswerText": "250 000 đồng",
+  "answers": [
+   {
+    "label": "Tổng số tiền vé",
+    "value": 250000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "bbt-28",
+  "title": "Ao nuôi cá tra và cá rô phi",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một ao nuôi 4 600 con cá tra, số cá rô phi ít hơn số cá tra 1 250 con. Người chủ ao bán đi 1 400 con cá tra và 950 con cá rô phi. Hỏi trong ao còn lại tất cả bao nhiêu con cá tra và cá rô phi?",
+  "givenFacts": [
+   "Cá tra ban đầu: 4 600 con",
+   "Cá rô phi ít hơn cá tra: 1 250 con",
+   "Bán đi: 1 400 cá tra và 950 cá rô phi"
+  ],
+  "questionAsked": "Tìm tổng số cá còn lại trong ao.",
+  "hints": [
+   "Bước 1: Tìm số cá rô phi lúc đầu (4 600 - 1 250).",
+   "Bước 2: Tìm tổng số cá tra và cá rô phi lúc đầu.",
+   "Bước 3: Trừ đi tổng số cá đã bán (1 400 + 950)."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số con cá rô phi lúc đầu là:",
+    "expression": "4 600 - 1 250 = 3 350 (con)"
+   },
+   {
+    "label": "Tổng số con cá tra và cá rô phi lúc đầu là:",
+    "expression": "4 600 + 3 350 = 7 950 (con)"
+   },
+   {
+    "label": "Số con cá còn lại trong ao là:",
+    "expression": "7 950 - (1 400 + 950) = 5 600 (con)"
+   }
+  ],
+  "checkNote": "Cá tra còn 3 200; cá rô phi còn 2 400; 3 200 + 2 400 = 5 600 (con).",
+  "finalAnswerText": "5 600 con cá",
+  "answers": [
+   {
+    "label": "Số cá còn lại",
+    "value": 5600,
+    "unit": "con cá"
+   }
+  ]
+ },
+ {
+  "id": "bbt-29",
+  "title": "Cửa hàng bán sữa hộp",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Một cửa hàng nhập về 9 600 hộp sữa. Ngày thứ nhất bán được 2 450 hộp, ngày thứ hai bán được ít hơn ngày thứ nhất 350 hộp. Hỏi cửa hàng còn lại bao nhiêu hộp sữa?",
+  "givenFacts": [
+   "Nhập về: 9 600 hộp sữa",
+   "Ngày thứ nhất bán: 2 450 hộp",
+   "Ngày thứ hai bán ít hơn ngày thứ nhất: 350 hộp"
+  ],
+  "questionAsked": "Tìm số hộp sữa còn lại.",
+  "hints": [
+   "Bước 1: Tìm số hộp sữa bán ngày thứ hai (2 450 - 350).",
+   "Bước 2: Tìm tổng số hộp sữa bán cả hai ngày.",
+   "Bước 3: Lấy 9 600 trừ đi tổng vừa tìm được."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số hộp sữa ngày thứ hai bán được là:",
+    "expression": "2 450 - 350 = 2 100 (hộp)"
+   },
+   {
+    "label": "Số hộp sữa cả hai ngày bán được là:",
+    "expression": "2 450 + 2 100 = 4 550 (hộp)"
+   },
+   {
+    "label": "Số hộp sữa cửa hàng còn lại là:",
+    "expression": "9 600 - 4 550 = 5 050 (hộp)"
+   }
+  ],
+  "checkNote": "4 550 + 5 050 = 9 600 (hộp sữa).",
+  "finalAnswerText": "5 050 hộp sữa",
+  "answers": [
+   {
+    "label": "Số hộp sữa còn lại",
+    "value": 5050,
+    "unit": "hộp sữa"
+   }
+  ]
+ },
+ {
+  "id": "bbt-30",
+  "title": "Đội tình nguyện trồng cây xanh",
+  "category": "ba-buoc-tinh",
+  "difficulty": "medium",
+  "prompt": "Tháng thứ nhất, đội tình nguyện trồng được 1 560 cây xanh. Tháng thứ hai trồng được nhiều hơn tháng thứ nhất 240 cây. Tháng thứ ba trồng được nhiều hơn tháng thứ hai 190 cây. Hỏi cả ba tháng đội trồng được bao nhiêu cây xanh?",
+  "givenFacts": [
+   "Tháng thứ nhất: 1 560 cây",
+   "Tháng thứ hai hơn tháng thứ nhất: 240 cây",
+   "Tháng thứ ba hơn tháng thứ hai: 190 cây"
+  ],
+  "questionAsked": "Tìm tổng số cây xanh cả ba tháng đội trồng được.",
+  "hints": [
+   "Bước 1: Tìm số cây trồng tháng thứ hai.",
+   "Bước 2: Tìm số cây trồng tháng thứ ba từ kết quả tháng thứ hai.",
+   "Bước 3: Cộng số cây của cả ba tháng."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số cây xanh tháng thứ hai trồng được là:",
+    "expression": "1 560 + 240 = 1 800 (cây)"
+   },
+   {
+    "label": "Số cây xanh tháng thứ ba trồng được là:",
+    "expression": "1 800 + 190 = 1 990 (cây)"
+   },
+   {
+    "label": "Số cây xanh cả ba tháng đội trồng được là:",
+    "expression": "1 560 + 1 800 + 1 990 = 5 350 (cây)"
+   }
+  ],
+  "checkNote": "1 560 + 1 800 = 3 360; 3 360 + 1 990 = 5 350 (cây).",
+  "finalAnswerText": "5 350 cây",
+  "answers": [
+   {
+    "label": "Tổng số cây cả ba tháng",
+    "value": 5350,
+    "unit": "cây"
+   }
+  ]
+ },
+ {
+  "id": "bbt-31",
+  "title": "Hai tổ may đồng phục",
+  "category": "ba-buoc-tinh",
+  "difficulty": "advanced",
+  "prompt": "Tổ Một may được 45 bộ đồng phục mỗi ngày và làm liên tục trong 6 ngày. Tổ Hai may được 38 bộ mỗi ngày và làm trong 5 ngày. Hỏi cả hai tổ may được tất cả bao nhiêu bộ đồng phục?",
+  "givenFacts": [
+   "Tổ Một: 45 bộ/ngày trong 6 ngày",
+   "Tổ Hai: 38 bộ/ngày trong 5 ngày"
+  ],
+  "questionAsked": "Tìm tổng số bộ đồng phục cả hai tổ may được.",
+  "hints": [
+   "Bước 1: Tìm số bộ đồng phục tổ Một may trong 6 ngày.",
+   "Bước 2: Tìm số bộ đồng phục tổ Hai may trong 5 ngày.",
+   "Bước 3: Cộng kết quả của cả hai tổ."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số bộ đồng phục tổ Một may được là:",
+    "expression": "45 × 6 = 270 (bộ)"
+   },
+   {
+    "label": "Số bộ đồng phục tổ Hai may được là:",
+    "expression": "38 × 5 = 190 (bộ)"
+   },
+   {
+    "label": "Số bộ đồng phục cả hai tổ may được là:",
+    "expression": "270 + 190 = 460 (bộ)"
+   }
+  ],
+  "checkNote": "270 + 190 = 460 (bộ đồng phục).",
+  "finalAnswerText": "460 bộ đồng phục",
+  "answers": [
+   {
+    "label": "Tổng số bộ đồng phục",
+    "value": 460,
+    "unit": "bộ đồng phục"
+   }
+  ]
+ },
+ {
+  "id": "bbt-32",
+  "title": "Bán gạo ngày thứ hai gấp đôi",
+  "category": "ba-buoc-tinh",
+  "difficulty": "advanced",
+  "prompt": "Một kho có 8 000 kg gạo. Ngày thứ nhất xuất bán 1 650 kg gạo. Ngày thứ hai xuất bán gấp 2 lần ngày thứ nhất. Hỏi trong kho còn lại bao nhiêu ki-lô-gam gạo?",
+  "givenFacts": [
+   "Ban đầu: 8 000 kg gạo",
+   "Ngày thứ nhất bán: 1 650 kg",
+   "Ngày thứ hai bán gấp 2 lần ngày thứ nhất"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam gạo còn lại trong kho.",
+  "hints": [
+   "Bước 1: Tìm số gạo bán ngày thứ hai (1 650 × 2).",
+   "Bước 2: Tìm tổng số gạo bán cả hai ngày.",
+   "Bước 3: Lấy 8 000 trừ đi tổng số gạo đã bán."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam gạo ngày thứ hai xuất bán là:",
+    "expression": "1 650 × 2 = 3 300 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo cả hai ngày xuất bán là:",
+    "expression": "1 650 + 3 300 = 4 950 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo còn lại trong kho là:",
+    "expression": "8 000 - 4 950 = 3 050 (kg)"
+   }
+  ],
+  "checkNote": "4 950 + 3 050 = 8 000 (kg).",
+  "finalAnswerText": "3 050 kg",
+  "answers": [
+   {
+    "label": "Số gạo còn lại trong kho",
+    "value": 3050,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "bbt-33",
+  "title": "Ba tổ làm bánh quy",
+  "category": "ba-buoc-tinh",
+  "difficulty": "advanced",
+  "prompt": "Một cơ sở có 3 tổ làm bánh. Tổ Một làm được 1 250 chiếc bánh. Tổ Hai làm được gấp 2 lần tổ Một. Tổ Ba làm được ít hơn tổ Hai 480 chiếc bánh. Hỏi cả ba tổ làm được bao nhiêu chiếc bánh?",
+  "givenFacts": [
+   "Tổ Một: 1 250 chiếc bánh",
+   "Tổ Hai gấp 2 lần tổ Một",
+   "Tổ Ba ít hơn tổ Hai: 480 chiếc bánh"
+  ],
+  "questionAsked": "Tìm tổng số chiếc bánh cả ba tổ làm được.",
+  "hints": [
+   "Bước 1: Tìm số bánh tổ Hai làm được (1 250 × 2).",
+   "Bước 2: Lấy số bánh tổ Hai trừ đi 480 để ra tổ Ba.",
+   "Bước 3: Cộng số bánh của cả ba tổ."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số chiếc bánh tổ Hai làm được là:",
+    "expression": "1 250 × 2 = 2 500 (chiếc)"
+   },
+   {
+    "label": "Số chiếc bánh tổ Ba làm được là:",
+    "expression": "2 500 - 480 = 2 020 (chiếc)"
+   },
+   {
+    "label": "Số chiếc bánh cả ba tổ làm được là:",
+    "expression": "1 250 + 2 500 + 2 020 = 5 770 (chiếc)"
+   }
+  ],
+  "checkNote": "1 250 + 2 500 = 3 750; 3 750 + 2 020 = 5 770 (chiếc).",
+  "finalAnswerText": "5 770 chiếc bánh",
+  "answers": [
+   {
+    "label": "Tổng số chiếc bánh cả ba tổ",
+    "value": 5770,
+    "unit": "chiếc bánh"
+   }
+  ]
+ },
+ {
+  "id": "th-14",
+  "title": "Tiền mừng tuổi của Nam và Huy",
+  "category": "tong-hieu",
+  "difficulty": "easy",
+  "prompt": "Nam và Huy có tổng cộng 120 000 đồng tiền mừng tuổi. Nam nhiều hơn Huy 20 000 đồng. Hỏi mỗi bạn có bao nhiêu tiền mừng tuổi?",
+  "givenFacts": [
+   "Tổng số tiền: 120 000 đồng",
+   "Nam hơn Huy: 20 000 đồng"
+  ],
+  "questionAsked": "Tìm số tiền mừng tuổi của Nam và Huy.",
+  "hints": [
+   "Nam là số lớn, Huy là số bé.",
+   "Nam = (120 000 + 20 000) : 2; Huy = (120 000 - 20 000) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tiền mừng tuổi của Nam là:",
+    "expression": "(120 000 + 20 000) : 2 = 70 000 (đồng)"
+   },
+   {
+    "label": "Số tiền mừng tuổi của Huy là:",
+    "expression": "(120 000 - 20 000) : 2 = 50 000 (đồng)"
+   }
+  ],
+  "checkNote": "70 000 + 50 000 = 120 000 (đồng) và 70 000 - 50 000 = 20 000 (đồng).",
+  "finalAnswerText": "Nam: 70 000 đồng; Huy: 50 000 đồng",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Nam",
+   "topParts": 4.5,
+   "bottomLabel": "Huy",
+   "bottomParts": 3.2,
+   "totalLabel": "120 000 đồng",
+   "diffLabel": "20 000 đồng",
+   "topAskLabel": "? đồng",
+   "bottomAskLabel": "? đồng"
+  },
+  "answers": [
+   {
+    "label": "Nam",
+    "value": 70000,
+    "unit": "đồng"
+   },
+   {
+    "label": "Huy",
+    "value": 50000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "th-15",
+  "title": "Số viên bi của Bình và Minh",
+  "category": "tong-hieu",
+  "difficulty": "easy",
+  "prompt": "Bình và Minh có tất cả 54 viên bi. Bình có ít hơn Minh 8 viên bi. Hỏi mỗi bạn có bao nhiêu viên bi?",
+  "givenFacts": [
+   "Tổng số bi: 54 viên bi",
+   "Bình ít hơn Minh: 8 viên bi"
+  ],
+  "questionAsked": "Tìm số viên bi của Bình và Minh.",
+  "hints": [
+   "Bình ít hơn Minh nên Bình là số bé, Minh là số lớn.",
+   "Bình = (54 - 8) : 2; Minh = (54 + 8) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số viên bi của Bình là:",
+    "expression": "(54 - 8) : 2 = 23 (viên bi)"
+   },
+   {
+    "label": "Số viên bi của Minh là:",
+    "expression": "(54 + 8) : 2 = 31 (viên bi)"
+   }
+  ],
+  "checkNote": "23 + 31 = 54 (viên bi) và 31 - 23 = 8 (viên bi).",
+  "finalAnswerText": "Bình: 23 viên bi; Minh: 31 viên bi",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Bình",
+   "topParts": 3.3,
+   "bottomLabel": "Minh",
+   "bottomParts": 4.5,
+   "totalLabel": "54 viên bi",
+   "diffLabel": "8 viên bi",
+   "topAskLabel": "? viên bi",
+   "bottomAskLabel": "? viên bi"
+  },
+  "answers": [
+   {
+    "label": "Bình",
+    "value": 23,
+    "unit": "viên bi"
+   },
+   {
+    "label": "Minh",
+    "value": 31,
+    "unit": "viên bi"
+   }
+  ]
+ },
+ {
+  "id": "th-16",
+  "title": "Số vở của Lan và Hoa",
+  "category": "tong-hieu",
+  "difficulty": "easy",
+  "prompt": "Lan và Hoa có tất cả 48 quyển vở. Lan có nhiều hơn Hoa 6 quyển vở. Hỏi Lan có bao nhiêu quyển vở?",
+  "givenFacts": [
+   "Tổng số vở: 48 quyển",
+   "Lan hơn Hoa: 6 quyển"
+  ],
+  "questionAsked": "Tìm số quyển vở của Lan (số lớn).",
+  "hints": [
+   "Lan là số lớn, Hoa là số bé.",
+   "Lan = (48 + 6) : 2; Hoa = (48 - 6) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số quyển vở của Lan là:",
+    "expression": "(48 + 6) : 2 = 27 (quyển)"
+   }
+  ],
+  "checkNote": "27 + 21 = 48 (quyển) và 27 - 21 = 6 (quyển).",
+  "finalAnswerText": "27 quyển vở",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Lan",
+   "topParts": 4.5,
+   "bottomLabel": "Hoa",
+   "bottomParts": 3.5,
+   "totalLabel": "48 quyển vở",
+   "diffLabel": "6 quyển vở",
+   "topAskLabel": "? quyển",
+   "bottomAskLabel": "? quyển"
+  },
+  "answers": [
+   {
+    "label": "Số vở của Lan",
+    "value": 27,
+    "unit": "quyển vở"
+   }
+  ]
+ },
+ {
+  "id": "th-17",
+  "title": "Hoa giấy hai tổ làm",
+  "category": "tong-hieu",
+  "difficulty": "easy",
+  "prompt": "Hai tổ lớp 4/14 làm được tất cả 64 bông hoa giấy. Tổ Một làm nhiều hơn tổ Hai 12 bông hoa. Hỏi mỗi tổ làm được bao nhiêu bông hoa giấy?",
+  "givenFacts": [
+   "Tổng số hoa: 64 bông",
+   "Tổ Một hơn tổ Hai: 12 bông"
+  ],
+  "questionAsked": "Tìm số bông hoa mỗi tổ làm được.",
+  "hints": [
+   "Tổ Một là số lớn, tổ Hai là số bé.",
+   "Tổ Một = (64 + 12) : 2; tổ Hai = (64 - 12) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số bông hoa tổ Một làm được là:",
+    "expression": "(64 + 12) : 2 = 38 (bông)"
+   },
+   {
+    "label": "Số bông hoa tổ Hai làm được là:",
+    "expression": "(64 - 12) : 2 = 26 (bông)"
+   }
+  ],
+  "checkNote": "38 + 26 = 64 (bông) và 38 - 26 = 12 (bông).",
+  "finalAnswerText": "Tổ Một: 38 bông hoa; Tổ Hai: 26 bông hoa",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Tổ Một",
+   "topParts": 4.5,
+   "bottomLabel": "Tổ Hai",
+   "bottomParts": 3.1,
+   "totalLabel": "64 bông hoa",
+   "diffLabel": "12 bông hoa",
+   "topAskLabel": "? bông",
+   "bottomAskLabel": "? bông"
+  },
+  "answers": [
+   {
+    "label": "Tổ Một",
+    "value": 38,
+    "unit": "bông hoa"
+   },
+   {
+    "label": "Tổ Hai",
+    "value": 26,
+    "unit": "bông hoa"
+   }
+  ]
+ },
+ {
+  "id": "th-18",
+  "title": "Đàn gà và vịt nhà bác Tư",
+  "category": "tong-hieu",
+  "difficulty": "easy",
+  "prompt": "Nhà bác Tư nuôi tất cả 90 con gà và vịt. Số gà nhiều hơn số vịt 16 con. Hỏi nhà bác Tư nuôi bao nhiêu con vịt?",
+  "givenFacts": [
+   "Tổng số gà và vịt: 90 con",
+   "Gà nhiều hơn vịt: 16 con"
+  ],
+  "questionAsked": "Tìm số con vịt (số bé).",
+  "hints": [
+   "Số gà là số lớn, số vịt là số bé.",
+   "Số gà = (90 + 16) : 2; số vịt = (90 - 16) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số con vịt nhà bác Tư nuôi là:",
+    "expression": "(90 - 16) : 2 = 37 (con)"
+   }
+  ],
+  "checkNote": "53 + 37 = 90 (con) và 53 - 37 = 16 (con).",
+  "finalAnswerText": "37 con",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Gà",
+   "topParts": 4.5,
+   "bottomLabel": "Vịt",
+   "bottomParts": 3.1,
+   "totalLabel": "90 con",
+   "diffLabel": "16 con",
+   "topAskLabel": "? con",
+   "bottomAskLabel": "? con"
+  },
+  "answers": [
+   {
+    "label": "Số con vịt",
+    "value": 37,
+    "unit": "con"
+   }
+  ]
+ },
+ {
+  "id": "th-19",
+  "title": "Cân nặng hai bao đường",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai bao đường cân nặng tất cả 130 kg. Bao thứ nhất nặng hơn bao thứ hai 14 kg. Hỏi mỗi bao đường cân nặng bao nhiêu ki-lô-gam?",
+  "givenFacts": [
+   "Tổng cân nặng: 130 kg",
+   "Bao thứ nhất hơn bao thứ hai: 14 kg"
+  ],
+  "questionAsked": "Tìm cân nặng mỗi bao đường.",
+  "hints": [
+   "Bao thứ nhất là số lớn, bao thứ hai là số bé.",
+   "Bao thứ nhất = (130 + 14) : 2; bao thứ hai = (130 - 14) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Bao đường thứ nhất cân nặng là:",
+    "expression": "(130 + 14) : 2 = 72 (kg)"
+   },
+   {
+    "label": "Bao đường thứ hai cân nặng là:",
+    "expression": "(130 - 14) : 2 = 58 (kg)"
+   }
+  ],
+  "checkNote": "72 + 58 = 130 (kg) và 72 - 58 = 14 (kg).",
+  "finalAnswerText": "Bao thứ nhất: 72 kg; Bao thứ hai: 58 kg",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Bao 1",
+   "topParts": 4.5,
+   "bottomLabel": "Bao 2",
+   "bottomParts": 3.6,
+   "totalLabel": "130 kg",
+   "diffLabel": "14 kg",
+   "topAskLabel": "? kg",
+   "bottomAskLabel": "? kg"
+  },
+  "answers": [
+   {
+    "label": "Bao thứ nhất",
+    "value": 72,
+    "unit": "kg"
+   },
+   {
+    "label": "Bao thứ hai",
+    "value": 58,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "th-20",
+  "title": "Hai thùng đựng dầu ăn",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai thùng đựng tất cả 240 lít dầu ăn. Thùng thứ nhất đựng ít hơn thùng thứ hai 36 lít. Hỏi thùng thứ hai đựng bao nhiêu lít dầu ăn?",
+  "givenFacts": [
+   "Tổng số dầu: 240 lít",
+   "Thùng thứ nhất ít hơn thùng thứ hai: 36 lít"
+  ],
+  "questionAsked": "Tìm số lít dầu ở thùng thứ hai (số lớn).",
+  "hints": [
+   "Thùng thứ nhất là số bé, thùng thứ hai là số lớn.",
+   "Thùng thứ nhất = (240 - 36) : 2; thùng thứ hai = (240 + 36) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số lít dầu thùng thứ hai đựng là:",
+    "expression": "(240 + 36) : 2 = 138 (lít)"
+   }
+  ],
+  "checkNote": "102 + 138 = 240 (lít) và 138 - 102 = 36 (lít).",
+  "finalAnswerText": "138 lít",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Thùng 1",
+   "topParts": 3.3,
+   "bottomLabel": "Thùng 2",
+   "bottomParts": 4.5,
+   "totalLabel": "240 lít",
+   "diffLabel": "36 lít",
+   "topAskLabel": "? lít",
+   "bottomAskLabel": "? lít"
+  },
+  "answers": [
+   {
+    "label": "Số dầu thùng thứ hai",
+    "value": 138,
+    "unit": "lít"
+   }
+  ]
+ },
+ {
+  "id": "th-21",
+  "title": "Tuổi của hai chị em",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Tổng số tuổi của hai chị em là 32 tuổi. Chị hơn em 8 tuổi. Hỏi mỗi người bao nhiêu tuổi?",
+  "givenFacts": [
+   "Tổng số tuổi: 32 tuổi",
+   "Chị hơn em: 8 tuổi"
+  ],
+  "questionAsked": "Tìm tuổi của chị và tuổi của em.",
+  "hints": [
+   "Tuổi chị là số lớn, tuổi em là số bé.",
+   "Tuổi chị = (32 + 8) : 2; tuổi em = (32 - 8) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tuổi của chị là:",
+    "expression": "(32 + 8) : 2 = 20 (tuổi)"
+   },
+   {
+    "label": "Tuổi của em là:",
+    "expression": "(32 - 8) : 2 = 12 (tuổi)"
+   }
+  ],
+  "checkNote": "20 + 12 = 32 (tuổi) và 20 - 12 = 8 (tuổi).",
+  "finalAnswerText": "Chị: 20 tuổi; Em: 12 tuổi",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Chị",
+   "topParts": 4.5,
+   "bottomLabel": "Em",
+   "bottomParts": 2.7,
+   "totalLabel": "32 tuổi",
+   "diffLabel": "8 tuổi",
+   "topAskLabel": "? tuổi",
+   "bottomAskLabel": "? tuổi"
+  },
+  "answers": [
+   {
+    "label": "Chị",
+    "value": 20,
+    "unit": "tuổi"
+   },
+   {
+    "label": "Em",
+    "value": 12,
+    "unit": "tuổi"
+   }
+  ]
+ },
+ {
+  "id": "th-22",
+  "title": "Hai đội làm đường nông thôn",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai đội công nhân làm được tất cả 840 m đường. Đội A làm nhiều hơn đội B 120 m đường. Hỏi mỗi đội làm được bao nhiêu mét đường?",
+  "givenFacts": [
+   "Tổng chiều dài đường: 840 m",
+   "Đội A hơn đội B: 120 m"
+  ],
+  "questionAsked": "Tìm số mét đường mỗi đội làm được.",
+  "hints": [
+   "Đội A là số lớn, đội B là số bé.",
+   "Đội A = (840 + 120) : 2; đội B = (840 - 120) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số mét đường đội A làm được là:",
+    "expression": "(840 + 120) : 2 = 480 (m)"
+   },
+   {
+    "label": "Số mét đường đội B làm được là:",
+    "expression": "(840 - 120) : 2 = 360 (m)"
+   }
+  ],
+  "checkNote": "480 + 360 = 840 (m) và 480 - 360 = 120 (m).",
+  "finalAnswerText": "Đội A: 480 m; Đội B: 360 m",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Đội A",
+   "topParts": 4.5,
+   "bottomLabel": "Đội B",
+   "bottomParts": 3.4,
+   "totalLabel": "840 m",
+   "diffLabel": "120 m",
+   "topAskLabel": "? m",
+   "bottomAskLabel": "? m"
+  },
+  "answers": [
+   {
+    "label": "Đội A",
+    "value": 480,
+    "unit": "m"
+   },
+   {
+    "label": "Đội B",
+    "value": 360,
+    "unit": "m"
+   }
+  ]
+ },
+ {
+  "id": "th-23",
+  "title": "Thu gom vỏ lon tái chế",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai lớp 4C và 4D thu gom được tất cả 360 vỏ lon tái chế. Lớp 4C thu gom ít hơn lớp 4D 40 vỏ lon. Hỏi mỗi lớp thu gom được bao nhiêu vỏ lon?",
+  "givenFacts": [
+   "Tổng số vỏ lon: 360 vỏ lon",
+   "Lớp 4C ít hơn lớp 4D: 40 vỏ lon"
+  ],
+  "questionAsked": "Tìm số vỏ lon mỗi lớp thu gom được.",
+  "hints": [
+   "Lớp 4C là số bé, lớp 4D là số lớn.",
+   "Lớp 4C = (360 - 40) : 2; lớp 4D = (360 + 40) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số vỏ lon lớp 4C thu gom được là:",
+    "expression": "(360 - 40) : 2 = 160 (vỏ lon)"
+   },
+   {
+    "label": "Số vỏ lon lớp 4D thu gom được là:",
+    "expression": "(360 + 40) : 2 = 200 (vỏ lon)"
+   }
+  ],
+  "checkNote": "160 + 200 = 360 (vỏ lon) và 200 - 160 = 40 (vỏ lon).",
+  "finalAnswerText": "Lớp 4C: 160 vỏ lon; Lớp 4D: 200 vỏ lon",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Lớp 4C",
+   "topParts": 3.6,
+   "bottomLabel": "Lớp 4D",
+   "bottomParts": 4.5,
+   "totalLabel": "360 vỏ lon",
+   "diffLabel": "40 vỏ lon",
+   "topAskLabel": "? vỏ lon",
+   "bottomAskLabel": "? vỏ lon"
+  },
+  "answers": [
+   {
+    "label": "Lớp 4C",
+    "value": 160,
+    "unit": "vỏ lon"
+   },
+   {
+    "label": "Lớp 4D",
+    "value": 200,
+    "unit": "vỏ lon"
+   }
+  ]
+ },
+ {
+  "id": "th-24",
+  "title": "Chu vi sân bóng rổ mini",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Một sân bóng rổ mini hình chữ nhật có chu vi 72 m, chiều dài hơn chiều rộng 8 m. Tính chiều dài và chiều rộng của sân bóng rổ đó.",
+  "givenFacts": [
+   "Chu vi: 72 m",
+   "Chiều dài hơn chiều rộng: 8 m"
+  ],
+  "questionAsked": "Tìm chiều dài và chiều rộng của sân.",
+  "hints": [
+   "Bước 1: Tìm nửa chu vi (Tổng chiều dài và chiều rộng): 72 : 2 = 36 (m).",
+   "Bước 2: Chiều dài = (36 + 8) : 2; chiều rộng = (36 - 8) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Nửa chu vi sân bóng rổ là:",
+    "expression": "72 : 2 = 36 (m)"
+   },
+   {
+    "label": "Chiều dài sân bóng rổ là:",
+    "expression": "(36 + 8) : 2 = 22 (m)"
+   },
+   {
+    "label": "Chiều rộng sân bóng rổ là:",
+    "expression": "(36 - 8) : 2 = 14 (m)"
+   }
+  ],
+  "checkNote": "(22 + 14) × 2 = 72 (m) và 22 - 14 = 8 (m).",
+  "finalAnswerText": "Chiều dài: 22 m; Chiều rộng: 14 m",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Chiều dài",
+   "topParts": 4.5,
+   "bottomLabel": "Chiều rộng",
+   "bottomParts": 2.9,
+   "totalLabel": "36 m",
+   "diffLabel": "8 m",
+   "topAskLabel": "? m",
+   "bottomAskLabel": "? m"
+  },
+  "answers": [
+   {
+    "label": "Chiều dài",
+    "value": 22,
+    "unit": "m"
+   },
+   {
+    "label": "Chiều rộng",
+    "value": 14,
+    "unit": "m"
+   }
+  ]
+ },
+ {
+  "id": "th-25",
+  "title": "Nửa chu vi tấm bảng lớp",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Một tấm bảng hình chữ nhật có nửa chu vi là 280 cm. Chiều dài hơn chiều rộng 60 cm. Tính chiều dài và chiều rộng của tấm bảng.",
+  "givenFacts": [
+   "Nửa chu vi (Tổng): 280 cm",
+   "Hiệu: 60 cm"
+  ],
+  "questionAsked": "Tìm chiều dài và chiều rộng tấm bảng.",
+  "hints": [
+   "Nửa chu vi chính là tổng của chiều dài và chiều rộng.",
+   "Chiều dài = (280 + 60) : 2; chiều rộng = (280 - 60) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Chiều dài tấm bảng là:",
+    "expression": "(280 + 60) : 2 = 170 (cm)"
+   },
+   {
+    "label": "Chiều rộng tấm bảng là:",
+    "expression": "(280 - 60) : 2 = 110 (cm)"
+   }
+  ],
+  "checkNote": "170 + 110 = 280 (cm) và 170 - 110 = 60 (cm).",
+  "finalAnswerText": "Chiều dài: 170 cm; Chiều rộng: 110 cm",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Chiều dài",
+   "topParts": 4.5,
+   "bottomLabel": "Chiều rộng",
+   "bottomParts": 2.9,
+   "totalLabel": "280 cm",
+   "diffLabel": "60 cm",
+   "topAskLabel": "? cm",
+   "bottomAskLabel": "? cm"
+  },
+  "answers": [
+   {
+    "label": "Chiều dài",
+    "value": 170,
+    "unit": "cm"
+   },
+   {
+    "label": "Chiều rộng",
+    "value": 110,
+    "unit": "cm"
+   }
+  ]
+ },
+ {
+  "id": "th-26",
+  "title": "Tìm hai số có tổng 2 640",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai số có tổng là 2 640 và hiệu là 480. Tìm hai số đó.",
+  "givenFacts": [
+   "Tổng: 2 640",
+   "Hiệu: 480"
+  ],
+  "questionAsked": "Tìm số lớn và số bé.",
+  "hints": [
+   "Số lớn = (2 640 + 480) : 2.",
+   "Số bé = (2 640 - 480) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số lớn là:",
+    "expression": "(2 640 + 480) : 2 = 1 560"
+   },
+   {
+    "label": "Số bé là:",
+    "expression": "(2 640 - 480) : 2 = 1 080"
+   }
+  ],
+  "checkNote": "1 560 + 1 080 = 2 640 và 1 560 - 1 080 = 480.",
+  "finalAnswerText": "Số lớn: 1 560; Số bé: 1 080",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Số lớn",
+   "topParts": 4.5,
+   "bottomLabel": "Số bé",
+   "bottomParts": 3.1,
+   "totalLabel": "2 640",
+   "diffLabel": "480",
+   "topAskLabel": "?",
+   "bottomAskLabel": "?"
+  },
+  "answers": [
+   {
+    "label": "Số lớn",
+    "value": 1560,
+    "unit": ""
+   },
+   {
+    "label": "Số bé",
+    "value": 1080,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "th-27",
+  "title": "Hai xe chở vật liệu xây dựng",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai xe tải chở tất cả 4 500 kg vật liệu xây dựng. Xe thứ nhất chở nhiều hơn xe thứ hai 700 kg. Hỏi mỗi xe chở bao nhiêu ki-lô-gam vật liệu?",
+  "givenFacts": [
+   "Tổng khối lượng: 4 500 kg",
+   "Xe thứ nhất hơn xe thứ hai: 700 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam vật liệu mỗi xe chở.",
+  "hints": [
+   "Xe thứ nhất là số lớn, xe thứ hai là số bé.",
+   "Xe thứ nhất = (4 500 + 700) : 2; xe thứ hai = (4 500 - 700) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Xe thứ nhất chở số ki-lô-gam vật liệu là:",
+    "expression": "(4 500 + 700) : 2 = 2 600 (kg)"
+   },
+   {
+    "label": "Xe thứ hai chở số ki-lô-gam vật liệu là:",
+    "expression": "(4 500 - 700) : 2 = 1 900 (kg)"
+   }
+  ],
+  "checkNote": "2 600 + 1 900 = 4 500 (kg) và 2 600 - 1 900 = 700 (kg).",
+  "finalAnswerText": "Xe thứ nhất: 2 600 kg; Xe thứ hai: 1 900 kg",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Xe 1",
+   "topParts": 4.5,
+   "bottomLabel": "Xe 2",
+   "bottomParts": 3.3,
+   "totalLabel": "4 500 kg",
+   "diffLabel": "700 kg",
+   "topAskLabel": "? kg",
+   "bottomAskLabel": "? kg"
+  },
+  "answers": [
+   {
+    "label": "Xe thứ nhất",
+    "value": 2600,
+    "unit": "kg"
+   },
+   {
+    "label": "Xe thứ hai",
+    "value": 1900,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "th-28",
+  "title": "Thu hoạch sầu riêng ở hai vườn",
+  "category": "tong-hieu",
+  "difficulty": "medium",
+  "prompt": "Hai vườn cây thu hoạch được tất cả 1 680 kg sầu riêng. Vườn A thu hoạch ít hơn vườn B 240 kg. Hỏi mỗi vườn thu hoạch được bao nhiêu ki-lô-gam sầu riêng?",
+  "givenFacts": [
+   "Tổng số sầu riêng: 1 680 kg",
+   "Vườn A ít hơn vườn B: 240 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam sầu riêng mỗi vườn thu hoạch được.",
+  "hints": [
+   "Vườn A là số bé, vườn B là số lớn.",
+   "Vườn A = (1 680 - 240) : 2; vườn B = (1 680 + 240) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số ki-lô-gam sầu riêng vườn A thu hoạch được là:",
+    "expression": "(1 680 - 240) : 2 = 720 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam sầu riêng vườn B thu hoạch được là:",
+    "expression": "(1 680 + 240) : 2 = 960 (kg)"
+   }
+  ],
+  "checkNote": "720 + 960 = 1 680 (kg) và 960 - 720 = 240 (kg).",
+  "finalAnswerText": "Vườn A: 720 kg; Vườn B: 960 kg",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Vườn A",
+   "topParts": 3.4,
+   "bottomLabel": "Vườn B",
+   "bottomParts": 4.5,
+   "totalLabel": "1 680 kg",
+   "diffLabel": "240 kg",
+   "topAskLabel": "? kg",
+   "bottomAskLabel": "? kg"
+  },
+  "answers": [
+   {
+    "label": "Vườn A",
+    "value": 720,
+    "unit": "kg"
+   },
+   {
+    "label": "Vườn B",
+    "value": 960,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "th-29",
+  "title": "Hai đội thu hoạch lúa (đổi tấn, tạ)",
+  "category": "tong-hieu",
+  "difficulty": "advanced",
+  "prompt": "Hai đội thu hoạch được tất cả 2 tấn 6 tạ lúa. Đội Một thu hoạch nhiều hơn đội Hai 4 tạ lúa. Hỏi đội Hai thu hoạch được bao nhiêu tạ lúa?",
+  "givenFacts": [
+   "Tổng: 2 tấn 6 tạ lúa (đổi ra tạ)",
+   "Đội Một hơn đội Hai: 4 tạ"
+  ],
+  "questionAsked": "Tìm số tạ lúa của đội Hai (số bé).",
+  "hints": [
+   "Bước 1: Đổi 2 tấn 6 tạ = 26 tạ.",
+   "Bước 2: Áp dụng Tổng = 26 tạ, Hiệu = 4 tạ."
+  ],
+  "solutionItems": [
+   {
+    "label": "Đổi:",
+    "expression": "2 tấn 6 tạ = 26 tạ"
+   },
+   {
+    "label": "Số tạ lúa đội Hai thu hoạch được là:",
+    "expression": "(26 - 4) : 2 = 11 (tạ)"
+   }
+  ],
+  "checkNote": "15 + 11 = 26 (tạ) = 2 tấn 6 tạ và 15 - 11 = 4 (tạ).",
+  "finalAnswerText": "11 tạ",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Đội Một",
+   "topParts": 4.5,
+   "bottomLabel": "Đội Hai",
+   "bottomParts": 3.3,
+   "totalLabel": "26 tạ",
+   "diffLabel": "4 tạ",
+   "topAskLabel": "? tạ",
+   "bottomAskLabel": "? tạ"
+  },
+  "answers": [
+   {
+    "label": "Số lúa đội Hai",
+    "value": 11,
+    "unit": "tạ"
+   }
+  ]
+ },
+ {
+  "id": "th-30",
+  "title": "Hai đoạn dây dài ngắn (đổi mét, đề-xi-mét)",
+  "category": "tong-hieu",
+  "difficulty": "advanced",
+  "prompt": "Hai đoạn dây dài tổng cộng 3 m 4 dm. Đoạn dây thứ nhất dài hơn đoạn dây thứ hai 6 dm. Hỏi mỗi đoạn dây dài bao nhiêu đề-xi-mét?",
+  "givenFacts": [
+   "Tổng độ dài: 3 m 4 dm (đổi ra dm)",
+   "Hiệu: 6 dm"
+  ],
+  "questionAsked": "Tìm độ dài mỗi đoạn dây theo đơn vị dm.",
+  "hints": [
+   "Bước 1: Đổi 3 m 4 dm = 34 dm.",
+   "Bước 2: Đoạn 1 = (34 + 6) : 2; đoạn 2 = (34 - 6) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Đổi:",
+    "expression": "3 m 4 dm = 34 dm"
+   },
+   {
+    "label": "Đoạn dây thứ nhất dài là:",
+    "expression": "(34 + 6) : 2 = 20 (dm)"
+   },
+   {
+    "label": "Đoạn dây thứ hai dài là:",
+    "expression": "(34 - 6) : 2 = 14 (dm)"
+   }
+  ],
+  "checkNote": "20 + 14 = 34 (dm) = 3 m 4 dm và 20 - 14 = 6 (dm).",
+  "finalAnswerText": "Đoạn thứ nhất: 20 dm; Đoạn thứ hai: 14 dm",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Đoạn 1",
+   "topParts": 4.5,
+   "bottomLabel": "Đoạn 2",
+   "bottomParts": 3.1,
+   "totalLabel": "34 dm",
+   "diffLabel": "6 dm",
+   "topAskLabel": "? dm",
+   "bottomAskLabel": "? dm"
+  },
+  "answers": [
+   {
+    "label": "Đoạn thứ nhất",
+    "value": 20,
+    "unit": "dm"
+   },
+   {
+    "label": "Đoạn thứ hai",
+    "value": 14,
+    "unit": "dm"
+   }
+  ]
+ },
+ {
+  "id": "th-31",
+  "title": "Hai số chẵn liên tiếp",
+  "category": "tong-hieu",
+  "difficulty": "advanced",
+  "prompt": "Tổng của hai số chẵn liên tiếp là 86. Tìm hai số chẵn đó.",
+  "givenFacts": [
+   "Tổng hai số: 86",
+   "Hai số chẵn liên tiếp hơn kém nhau 2 đơn vị"
+  ],
+  "questionAsked": "Tìm hai số chẵn liên tiếp.",
+  "hints": [
+   "Hai số chẵn liên tiếp có hiệu là 2.",
+   "Số lớn = (86 + 2) : 2; số bé = (86 - 2) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Hiệu của hai số chẵn liên tiếp là:",
+    "expression": "2"
+   },
+   {
+    "label": "Số chẵn lớn là:",
+    "expression": "(86 + 2) : 2 = 44"
+   },
+   {
+    "label": "Số chẵn bé là:",
+    "expression": "(86 - 2) : 2 = 42"
+   }
+  ],
+  "checkNote": "42 + 44 = 86 và hai số 42, 44 là hai số chẵn liên tiếp.",
+  "finalAnswerText": "Số lớn: 44; Số bé: 42",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Số lớn",
+   "topParts": 4.5,
+   "bottomLabel": "Số bé",
+   "bottomParts": 4,
+   "totalLabel": "86",
+   "diffLabel": "2",
+   "topAskLabel": "?",
+   "bottomAskLabel": "?"
+  },
+  "answers": [
+   {
+    "label": "Số lớn",
+    "value": 44,
+    "unit": ""
+   },
+   {
+    "label": "Số bé",
+    "value": 42,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "th-32",
+  "title": "Chu vi mảnh đất hình chữ nhật",
+  "category": "tong-hieu",
+  "difficulty": "advanced",
+  "prompt": "Một mảnh đất hình chữ nhật có chu vi là 160 m. Chiều dài hơn chiều rộng 16 m. Tính chiều dài và chiều rộng mảnh đất đó.",
+  "givenFacts": [
+   "Chu vi: 160 m",
+   "Chiều dài hơn chiều rộng: 16 m"
+  ],
+  "questionAsked": "Tìm chiều dài và chiều rộng mảnh đất.",
+  "hints": [
+   "Bước 1: Tìm nửa chu vi mảnh đất (160 : 2 = 80 m).",
+   "Bước 2: Áp dụng Tổng = 80 m, Hiệu = 16 m."
+  ],
+  "solutionItems": [
+   {
+    "label": "Nửa chu vi mảnh đất là:",
+    "expression": "160 : 2 = 80 (m)"
+   },
+   {
+    "label": "Chiều dài mảnh đất là:",
+    "expression": "(80 + 16) : 2 = 48 (m)"
+   },
+   {
+    "label": "Chiều rộng mảnh đất là:",
+    "expression": "(80 - 16) : 2 = 32 (m)"
+   }
+  ],
+  "checkNote": "(48 + 32) × 2 = 160 (m) và 48 - 32 = 16 (m).",
+  "finalAnswerText": "Chiều dài: 48 m; Chiều rộng: 32 m",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Chiều dài",
+   "topParts": 4.5,
+   "bottomLabel": "Chiều rộng",
+   "bottomParts": 3,
+   "totalLabel": "80 m",
+   "diffLabel": "16 m",
+   "topAskLabel": "? m",
+   "bottomAskLabel": "? m"
+  },
+  "answers": [
+   {
+    "label": "Chiều dài",
+    "value": 48,
+    "unit": "m"
+   },
+   {
+    "label": "Chiều rộng",
+    "value": 32,
+    "unit": "m"
+   }
+  ]
+ },
+ {
+  "id": "th-33",
+  "title": "Tuổi của ông và cháu",
+  "category": "tong-hieu",
+  "difficulty": "advanced",
+  "prompt": "Hiện nay tổng số tuổi của ông và cháu là 76 tuổi. Ông hơn cháu 56 tuổi. Hỏi hiện nay cháu bao nhiêu tuổi?",
+  "givenFacts": [
+   "Tổng số tuổi: 76 tuổi",
+   "Ông hơn cháu: 56 tuổi"
+  ],
+  "questionAsked": "Tìm tuổi của cháu hiện nay (số bé).",
+  "hints": [
+   "Tuổi ông là số lớn, tuổi cháu là số bé.",
+   "Tuổi ông = (76 + 56) : 2; tuổi cháu = (76 - 56) : 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Số tuổi của cháu hiện nay là:",
+    "expression": "(76 - 56) : 2 = 10 (tuổi)"
+   }
+  ],
+  "checkNote": "66 + 10 = 76 (tuổi) và 66 - 10 = 56 (tuổi).",
+  "finalAnswerText": "10 tuổi",
+  "barModel": {
+   "type": "sum-diff",
+   "topLabel": "Ông",
+   "topParts": 4.5,
+   "bottomLabel": "Cháu",
+   "bottomParts": 1.4,
+   "totalLabel": "76 tuổi",
+   "diffLabel": "56 tuổi",
+   "topAskLabel": "? tuổi",
+   "bottomAskLabel": "? tuổi"
+  },
+  "answers": [
+   {
+    "label": "Tuổi của cháu",
+    "value": 10,
+    "unit": "tuổi"
+   }
+  ]
+ },
+ {
+  "id": "tbc-14",
+  "title": "Điểm thi đua trong ba tuần",
+  "category": "trung-binh-cong",
+  "difficulty": "easy",
+  "prompt": "Trong ba tuần, lớp 4/14 lần lượt đạt được 12 điểm, 15 điểm và 18 điểm thi đua. Hỏi trung bình mỗi tuần lớp đạt được bao nhiêu điểm thi đua?",
+  "givenFacts": [
+   "Tuần 1: 12 điểm",
+   "Tuần 2: 15 điểm",
+   "Tuần 3: 18 điểm"
+  ],
+  "questionAsked": "Tính trung bình mỗi tuần đạt được bao nhiêu điểm.",
+  "hints": [
+   "Cộng điểm thi đua của cả 3 tuần.",
+   "Lấy tổng đó chia cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số điểm thi đua trong ba tuần là:",
+    "expression": "12 + 15 + 18 = 45 (điểm)"
+   },
+   {
+    "label": "Trung bình mỗi tuần lớp đạt được số điểm là:",
+    "expression": "45 : 3 = 15 (điểm)"
+   }
+  ],
+  "checkNote": "15 × 3 = 45 (điểm), bằng 12 + 15 + 18.",
+  "finalAnswerText": "15 điểm",
+  "answers": [
+   {
+    "label": "Trung bình mỗi tuần",
+    "value": 15,
+    "unit": "điểm"
+   }
+  ]
+ },
+ {
+  "id": "tbc-15",
+  "title": "Cân nặng trung bình hai bao gạo",
+  "category": "trung-binh-cong",
+  "difficulty": "easy",
+  "prompt": "Bao gạo thứ nhất nặng 38 kg, bao gạo thứ hai nặng 46 kg. Hỏi trung bình mỗi bao gạo nặng bao nhiêu ki-lô-gam?",
+  "givenFacts": [
+   "Bao 1: 38 kg",
+   "Bao 2: 46 kg"
+  ],
+  "questionAsked": "Tìm cân nặng trung bình của mỗi bao gạo.",
+  "hints": [
+   "Tính tổng cân nặng của cả 2 bao.",
+   "Chia tổng đó cho 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng cân nặng của hai bao gạo là:",
+    "expression": "38 + 46 = 84 (kg)"
+   },
+   {
+    "label": "Trung bình mỗi bao gạo nặng là:",
+    "expression": "84 : 2 = 42 (kg)"
+   }
+  ],
+  "checkNote": "42 × 2 = 84 (kg), bằng 38 + 46.",
+  "finalAnswerText": "42 kg",
+  "answers": [
+   {
+    "label": "Trung bình mỗi bao",
+    "value": 42,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "tbc-16",
+  "title": "Số kẹo trung bình của ba bạn",
+  "category": "trung-binh-cong",
+  "difficulty": "easy",
+  "prompt": "Mai có 17 viên kẹo, Mi có 21 viên kẹo, An có 16 viên kẹo. Hỏi trung bình mỗi bạn có bao nhiêu viên kẹo?",
+  "givenFacts": [
+   "Mai: 17 viên",
+   "Mi: 21 viên",
+   "An: 16 viên"
+  ],
+  "questionAsked": "Tính số viên kẹo trung bình của mỗi bạn.",
+  "hints": [
+   "Tìm tổng số kẹo của cả 3 bạn.",
+   "Chia tổng cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số viên kẹo của cả ba bạn là:",
+    "expression": "17 + 21 + 16 = 54 (viên)"
+   },
+   {
+    "label": "Trung bình mỗi bạn có số viên kẹo là:",
+    "expression": "54 : 3 = 18 (viên)"
+   }
+  ],
+  "checkNote": "18 × 3 = 54 (viên), bằng 17 + 21 + 16.",
+  "finalAnswerText": "18 viên kẹo",
+  "answers": [
+   {
+    "label": "Trung bình mỗi bạn",
+    "value": 18,
+    "unit": "viên kẹo"
+   }
+  ]
+ },
+ {
+  "id": "tbc-17",
+  "title": "Số hoa giấy của bốn tổ",
+  "category": "trung-binh-cong",
+  "difficulty": "easy",
+  "prompt": "Bốn tổ trang trí lớp học lần lượt làm được 22 bông, 26 bông, 20 bông và 28 bông hoa giấy. Hỏi trung bình mỗi tổ làm được bao nhiêu bông hoa giấy?",
+  "givenFacts": [
+   "4 tổ lần lượt: 22, 26, 20 và 28 bông hoa"
+  ],
+  "questionAsked": "Tính trung bình mỗi tổ làm được bao nhiêu bông hoa.",
+  "hints": [
+   "Cộng số bông hoa của cả 4 tổ.",
+   "Lấy tổng đó chia cho 4."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số bông hoa giấy bốn tổ làm được là:",
+    "expression": "22 + 26 + 20 + 28 = 96 (bông)"
+   },
+   {
+    "label": "Trung bình mỗi tổ làm được số bông hoa giấy là:",
+    "expression": "96 : 4 = 24 (bông)"
+   }
+  ],
+  "checkNote": "24 × 4 = 96 (bông), bằng 22 + 26 + 20 + 28.",
+  "finalAnswerText": "24 bông hoa",
+  "answers": [
+   {
+    "label": "Trung bình mỗi tổ",
+    "value": 24,
+    "unit": "bông hoa"
+   }
+  ]
+ },
+ {
+  "id": "tbc-18",
+  "title": "Trung bình cộng của ba số",
+  "category": "trung-binh-cong",
+  "difficulty": "easy",
+  "prompt": "Tìm số trung bình cộng của ba số 150, 180 và 210.",
+  "givenFacts": [
+   "Ba số đã cho: 150, 180 và 210"
+  ],
+  "questionAsked": "Tìm trung bình cộng của ba số đó.",
+  "hints": [
+   "Tính tổng: 150 + 180 + 210.",
+   "Chia tổng cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng của ba số là:",
+    "expression": "150 + 180 + 210 = 540"
+   },
+   {
+    "label": "Số trung bình cộng của ba số là:",
+    "expression": "540 : 3 = 180"
+   }
+  ],
+  "checkNote": "180 × 3 = 540, bằng 150 + 180 + 210.",
+  "finalAnswerText": "180",
+  "answers": [
+   {
+    "label": "Số trung bình cộng",
+    "value": 180,
+    "unit": ""
+   }
+  ]
+ },
+ {
+  "id": "tbc-19",
+  "title": "Tiền tiết kiệm trong bốn tháng",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Trong bốn tháng đầu năm, Lan lần lượt tiết kiệm được 45 000 đồng, 52 000 đồng, 48 000 đồng và 55 000 đồng. Hỏi trung bình mỗi tháng Lan tiết kiệm được bao nhiêu tiền?",
+  "givenFacts": [
+   "4 tháng: 45 000, 52 000, 48 000 và 55 000 đồng"
+  ],
+  "questionAsked": "Tính trung bình mỗi tháng Lan tiết kiệm được bao nhiêu tiền.",
+  "hints": [
+   "Cộng tiền tiết kiệm của cả 4 tháng.",
+   "Chia tổng số tiền cho 4."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số tiền Lan tiết kiệm trong bốn tháng là:",
+    "expression": "45 000 + 52 000 + 48 000 + 55 000 = 200 000 (đồng)"
+   },
+   {
+    "label": "Trung bình mỗi tháng Lan tiết kiệm được số tiền là:",
+    "expression": "200 000 : 4 = 50 000 (đồng)"
+   }
+  ],
+  "checkNote": "50 000 × 4 = 200 000 (đồng).",
+  "finalAnswerText": "50 000 đồng",
+  "answers": [
+   {
+    "label": "Trung bình mỗi tháng",
+    "value": 50000,
+    "unit": "đồng"
+   }
+  ]
+ },
+ {
+  "id": "tbc-20",
+  "title": "Thu hoạch dưa hấu ba ngày",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một ruộng dưa hấu thu hoạch được 320 kg trong ngày thứ nhất, 350 kg trong ngày thứ hai và 380 kg trong ngày thứ ba. Hỏi trung bình mỗi ngày thu hoạch được bao nhiêu ki-lô-gam dưa hấu?",
+  "givenFacts": [
+   "Ngày 1: 320 kg",
+   "Ngày 2: 350 kg",
+   "Ngày 3: 380 kg"
+  ],
+  "questionAsked": "Tìm trung bình mỗi ngày thu hoạch bao nhiêu kg dưa hấu.",
+  "hints": [
+   "Tìm tổng số dưa hấu thu hoạch trong 3 ngày.",
+   "Chia tổng đó cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số ki-lô-gam dưa hấu thu hoạch trong ba ngày là:",
+    "expression": "320 + 350 + 380 = 1 050 (kg)"
+   },
+   {
+    "label": "Trung bình mỗi ngày thu hoạch được số ki-lô-gam dưa hấu là:",
+    "expression": "1 050 : 3 = 350 (kg)"
+   }
+  ],
+  "checkNote": "350 × 3 = 1 050 (kg).",
+  "finalAnswerText": "350 kg",
+  "answers": [
+   {
+    "label": "Trung bình mỗi ngày",
+    "value": 350,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "tbc-21",
+  "title": "Sản lượng sữa bò ba ngày",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một trang trại thu được 115 lít sữa trong ngày thứ nhất, 128 lít sữa trong ngày thứ hai và 132 lít sữa trong ngày thứ ba. Hỏi trung bình mỗi ngày trang trại thu được bao nhiêu lít sữa?",
+  "givenFacts": [
+   "Ngày 1: 115 lít",
+   "Ngày 2: 128 lít",
+   "Ngày 3: 132 lít"
+  ],
+  "questionAsked": "Tìm trung bình mỗi ngày thu được bao nhiêu lít sữa.",
+  "hints": [
+   "Cộng số lít sữa của 3 ngày.",
+   "Chia tổng đó cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số lít sữa thu được trong ba ngày là:",
+    "expression": "115 + 128 + 132 = 375 (lít)"
+   },
+   {
+    "label": "Trung bình mỗi ngày trang trại thu được số lít sữa là:",
+    "expression": "375 : 3 = 125 (lít)"
+   }
+  ],
+  "checkNote": "125 × 3 = 375 (lít).",
+  "finalAnswerText": "125 lít sữa",
+  "answers": [
+   {
+    "label": "Trung bình mỗi ngày",
+    "value": 125,
+    "unit": "lít sữa"
+   }
+  ]
+ },
+ {
+  "id": "tbc-22",
+  "title": "Sản phẩm làm được trong bốn ca",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Bốn ca sản xuất lần lượt làm được 210 sản phẩm, 235 sản phẩm, 225 sản phẩm và 250 sản phẩm. Hỏi trung bình mỗi ca làm được bao nhiêu sản phẩm?",
+  "givenFacts": [
+   "4 ca: 210, 235, 225 và 250 sản phẩm"
+  ],
+  "questionAsked": "Tìm trung bình mỗi ca làm được bao nhiêu sản phẩm.",
+  "hints": [
+   "Tìm tổng số sản phẩm của cả 4 ca.",
+   "Lấy tổng đó chia cho 4."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số sản phẩm bốn ca làm được là:",
+    "expression": "210 + 235 + 225 + 250 = 920 (sản phẩm)"
+   },
+   {
+    "label": "Trung bình mỗi ca làm được số sản phẩm là:",
+    "expression": "920 : 4 = 230 (sản phẩm)"
+   }
+  ],
+  "checkNote": "230 × 4 = 920 (sản phẩm).",
+  "finalAnswerText": "230 sản phẩm",
+  "answers": [
+   {
+    "label": "Trung bình mỗi ca",
+    "value": 230,
+    "unit": "sản phẩm"
+   }
+  ]
+ },
+ {
+  "id": "tbc-23",
+  "title": "Sĩ số trung bình bốn lớp khối Bốn",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Bốn lớp của khối Bốn có sĩ số lần lượt là 34 học sinh, 36 học sinh, 35 học sinh và 39 học sinh. Hỏi trung bình mỗi lớp có bao nhiêu học sinh?",
+  "givenFacts": [
+   "4 lớp: 34, 36, 35 và 39 học sinh"
+  ],
+  "questionAsked": "Tìm sĩ số trung bình của mỗi lớp.",
+  "hints": [
+   "Tính tổng số học sinh của 4 lớp.",
+   "Chia tổng đó cho 4."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số học sinh của bốn lớp là:",
+    "expression": "34 + 36 + 35 + 39 = 144 (học sinh)"
+   },
+   {
+    "label": "Trung bình mỗi lớp có số học sinh là:",
+    "expression": "144 : 4 = 36 (học sinh)"
+   }
+  ],
+  "checkNote": "36 × 4 = 144 (học sinh).",
+  "finalAnswerText": "36 học sinh",
+  "answers": [
+   {
+    "label": "Trung bình mỗi lớp",
+    "value": 36,
+    "unit": "học sinh"
+   }
+  ]
+ },
+ {
+  "id": "tbc-24",
+  "title": "Quãng đường tàu thủy đi mỗi giờ",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Một tàu thủy đi trong ba giờ: giờ thứ nhất đi 36 km, giờ thứ hai đi 42 km, giờ thứ ba đi 39 km. Hỏi trung bình mỗi giờ tàu thủy đi được bao nhiêu ki-lô-mét?",
+  "givenFacts": [
+   "Giờ 1: 36 km",
+   "Giờ 2: 42 km",
+   "Giờ 3: 39 km"
+  ],
+  "questionAsked": "Tìm trung bình mỗi giờ tàu đi được bao nhiêu km.",
+  "hints": [
+   "Cộng quãng đường 3 giờ lại.",
+   "Chia tổng đó cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng quãng đường tàu thủy đi trong ba giờ là:",
+    "expression": "36 + 42 + 39 = 117 (km)"
+   },
+   {
+    "label": "Trung bình mỗi giờ tàu thủy đi được số ki-lô-mét là:",
+    "expression": "117 : 3 = 39 (km)"
+   }
+  ],
+  "checkNote": "39 × 3 = 117 (km).",
+  "finalAnswerText": "39 km",
+  "answers": [
+   {
+    "label": "Trung bình mỗi giờ",
+    "value": 39,
+    "unit": "km"
+   }
+  ]
+ },
+ {
+  "id": "tbc-25",
+  "title": "Lượng mưa trung bình năm ngày",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Lượng mưa đo được trong năm ngày liên tiếp lần lượt là 12 mm, 18 mm, 15 mm, 20 mm và 10 mm. Hỏi trung bình mỗi ngày lượng mưa là bao nhiêu mi-li-mét?",
+  "givenFacts": [
+   "5 ngày: 12, 18, 15, 20 và 10 mm"
+  ],
+  "questionAsked": "Tìm lượng mưa trung bình mỗi ngày.",
+  "hints": [
+   "Tìm tổng lượng mưa của cả 5 ngày.",
+   "Chia tổng đó cho 5 (vì có 5 ngày)."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng lượng mưa trong năm ngày là:",
+    "expression": "12 + 18 + 15 + 20 + 10 = 75 (mm)"
+   },
+   {
+    "label": "Trung bình mỗi ngày lượng mưa là:",
+    "expression": "75 : 5 = 15 (mm)"
+   }
+  ],
+  "checkNote": "15 × 5 = 75 (mm).",
+  "finalAnswerText": "15 mm",
+  "answers": [
+   {
+    "label": "Lượng mưa trung bình mỗi ngày",
+    "value": 15,
+    "unit": "mm"
+   }
+  ]
+ },
+ {
+  "id": "tbc-26",
+  "title": "Hai chuyến xe chở cà phê",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Chuyến xe thứ nhất chở 2 480 kg cà phê, chuyến xe thứ hai chở 2 720 kg cà phê. Hỏi trung bình mỗi chuyến xe chở bao nhiêu ki-lô-gam cà phê?",
+  "givenFacts": [
+   "Chuyến 1: 2 480 kg",
+   "Chuyến 2: 2 720 kg"
+  ],
+  "questionAsked": "Tìm trung bình mỗi chuyến xe chở bao nhiêu kg cà phê.",
+  "hints": [
+   "Cộng khối lượng cả 2 chuyến xe.",
+   "Chia tổng đó cho 2."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số ki-lô-gam cà phê hai chuyến xe chở là:",
+    "expression": "2 480 + 2 720 = 5 200 (kg)"
+   },
+   {
+    "label": "Trung bình mỗi chuyến xe chở số ki-lô-gam cà phê là:",
+    "expression": "5 200 : 2 = 2 600 (kg)"
+   }
+  ],
+  "checkNote": "2 600 × 2 = 5 200 (kg).",
+  "finalAnswerText": "2 600 kg",
+  "answers": [
+   {
+    "label": "Trung bình mỗi chuyến xe",
+    "value": 2600,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "tbc-27",
+  "title": "Trung bình số trang truyện đọc mỗi ngày",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Ngày thứ nhất Huy đọc 28 trang truyện, ngày thứ hai đọc 34 trang truyện, ngày thứ ba đọc 40 trang truyện. Hỏi trung bình mỗi ngày Huy đọc được bao nhiêu trang truyện?",
+  "givenFacts": [
+   "Ngày 1: 28 trang",
+   "Ngày 2: 34 trang",
+   "Ngày 3: 40 trang"
+  ],
+  "questionAsked": "Tìm số trang truyện trung bình Huy đọc mỗi ngày.",
+  "hints": [
+   "Tìm tổng số trang truyện cả 3 ngày.",
+   "Chia tổng đó cho 3."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số trang truyện Huy đọc trong ba ngày là:",
+    "expression": "28 + 34 + 40 = 102 (trang)"
+   },
+   {
+    "label": "Trung bình mỗi ngày Huy đọc được số trang truyện là:",
+    "expression": "102 : 3 = 34 (trang)"
+   }
+  ],
+  "checkNote": "34 × 3 = 102 (trang).",
+  "finalAnswerText": "34 trang truyện",
+  "answers": [
+   {
+    "label": "Trung bình mỗi ngày",
+    "value": 34,
+    "unit": "trang truyện"
+   }
+  ]
+ },
+ {
+  "id": "tbc-28",
+  "title": "Tìm cân nặng bao thứ ba",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Trung bình cộng cân nặng của ba bao gạo là 45 kg. Biết bao thứ nhất nặng 42 kg, bao thứ hai nặng 46 kg. Hỏi bao thứ ba nặng bao nhiêu ki-lô-gam?",
+  "givenFacts": [
+   "Trung bình 3 bao: 45 kg/bao",
+   "Bao 1: 42 kg; bao 2: 46 kg"
+  ],
+  "questionAsked": "Tìm cân nặng bao gạo thứ ba.",
+  "hints": [
+   "Bài toán ngược: tổng cân nặng 3 bao là 45 × 3 = 135 (kg).",
+   "Trừ đi tổng cân nặng 2 bao đầu."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng cân nặng của cả ba bao gạo là:",
+    "expression": "45 × 3 = 135 (kg)"
+   },
+   {
+    "label": "Tổng cân nặng của bao thứ nhất và bao thứ hai là:",
+    "expression": "42 + 46 = 88 (kg)"
+   },
+   {
+    "label": "Bao gạo thứ ba cân nặng là:",
+    "expression": "135 - 88 = 47 (kg)"
+   }
+  ],
+  "checkNote": "(42 + 46 + 47) : 3 = 135 : 3 = 45 (kg).",
+  "finalAnswerText": "47 kg",
+  "answers": [
+   {
+    "label": "Cân nặng bao thứ ba",
+    "value": 47,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "tbc-29",
+  "title": "Tìm số vở lớp 4C quyên góp",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Ba lớp 4A, 4B và 4C trung bình mỗi lớp quyên góp được 120 quyển vở. Biết lớp 4A quyên góp 112 quyển, lớp 4B quyên góp 125 quyển. Hỏi lớp 4C quyên góp được bao nhiêu quyển vở?",
+  "givenFacts": [
+   "Trung bình 3 lớp: 120 quyển",
+   "Lớp 4A: 112 quyển; lớp 4B: 125 quyển"
+  ],
+  "questionAsked": "Tìm số quyển vở lớp 4C quyên góp được.",
+  "hints": [
+   "Tìm tổng số vở cả 3 lớp (120 × 3).",
+   "Trừ đi tổng số vở lớp 4A và 4B."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số quyển vở cả ba lớp quyên góp được là:",
+    "expression": "120 × 3 = 360 (quyển)"
+   },
+   {
+    "label": "Tổng số quyển vở lớp 4A và lớp 4B quyên góp được là:",
+    "expression": "112 + 125 = 237 (quyển)"
+   },
+   {
+    "label": "Số quyển vở lớp 4C quyên góp được là:",
+    "expression": "360 - 237 = 123 (quyển)"
+   }
+  ],
+  "checkNote": "(112 + 125 + 123) : 3 = 360 : 3 = 120 (quyển).",
+  "finalAnswerText": "123 quyển vở",
+  "answers": [
+   {
+    "label": "Số vở lớp 4C",
+    "value": 123,
+    "unit": "quyển vở"
+   }
+  ]
+ },
+ {
+  "id": "tbc-30",
+  "title": "Tìm số gạo bán ngày thứ ba",
+  "category": "trung-binh-cong",
+  "difficulty": "medium",
+  "prompt": "Trung bình mỗi ngày trong 3 ngày, cửa hàng bán được 240 kg gạo. Ngày thứ nhất bán 215 kg, ngày thứ hai bán 245 kg. Hỏi ngày thứ ba cửa hàng bán được bao nhiêu ki-lô-gam gạo?",
+  "givenFacts": [
+   "Trung bình 3 ngày: 240 kg/ngày",
+   "Ngày 1: 215 kg; ngày 2: 245 kg"
+  ],
+  "questionAsked": "Tìm số ki-lô-gam gạo ngày thứ ba bán được.",
+  "hints": [
+   "Tìm tổng số gạo bán trong 3 ngày (240 × 3).",
+   "Trừ đi tổng 2 ngày đầu."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng số ki-lô-gam gạo bán trong ba ngày là:",
+    "expression": "240 × 3 = 720 (kg)"
+   },
+   {
+    "label": "Tổng số ki-lô-gam gạo bán trong hai ngày đầu là:",
+    "expression": "215 + 245 = 460 (kg)"
+   },
+   {
+    "label": "Số ki-lô-gam gạo ngày thứ ba bán được là:",
+    "expression": "720 - 460 = 260 (kg)"
+   }
+  ],
+  "checkNote": "(215 + 245 + 260) : 3 = 720 : 3 = 240 (kg).",
+  "finalAnswerText": "260 kg",
+  "answers": [
+   {
+    "label": "Số gạo ngày thứ ba",
+    "value": 260,
+    "unit": "kg"
+   }
+  ]
+ },
+ {
+  "id": "tbc-31",
+  "title": "Điểm kiểm tra thứ tư của Nam",
+  "category": "trung-binh-cong",
+  "difficulty": "advanced",
+  "prompt": "Nam đã có điểm 3 bài kiểm tra là 7, 9 và 9. Để điểm trung bình cả 4 bài kiểm tra là 8 điểm thì bài thứ tư Nam cần đạt mấy điểm?",
+  "givenFacts": [
+   "3 bài đầu: 7, 9, 9",
+   "Trung bình mong muốn 4 bài: 8 điểm"
+  ],
+  "questionAsked": "Tìm điểm bài kiểm tra thứ tư.",
+  "hints": [
+   "Tổng điểm cần có của 4 bài: 8 × 4 = 32 (điểm).",
+   "Lấy 32 trừ đi tổng điểm 3 bài đầu."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng điểm của 4 bài để trung bình đạt 8 điểm là:",
+    "expression": "8 × 4 = 32 (điểm)"
+   },
+   {
+    "label": "Tổng điểm 3 bài đầu của Nam là:",
+    "expression": "7 + 9 + 9 = 25 (điểm)"
+   },
+   {
+    "label": "Bài thứ tư Nam cần đạt số điểm là:",
+    "expression": "32 - 25 = 7 (điểm)"
+   }
+  ],
+  "checkNote": "(7 + 9 + 9 + 7) : 4 = 32 : 4 = 8 (điểm).",
+  "finalAnswerText": "7 điểm",
+  "answers": [
+   {
+    "label": "Điểm bài thứ tư",
+    "value": 7,
+    "unit": "điểm"
+   }
+  ]
+ },
+ {
+  "id": "tbc-32",
+  "title": "Quãng đường ô tô giờ thứ tư",
+  "category": "trung-binh-cong",
+  "difficulty": "advanced",
+  "prompt": "Một ô tô chạy trong 4 giờ, trung bình mỗi giờ đi được 50 km. Ba giờ đầu ô tô lần lượt đi được 44 km, 52 km và 48 km. Hỏi giờ thứ tư ô tô đi được bao nhiêu ki-lô-mét?",
+  "givenFacts": [
+   "Trung bình 4 giờ: 50 km/giờ",
+   "3 giờ đầu: 44 km, 52 km, 48 km"
+  ],
+  "questionAsked": "Tìm quãng đường ô tô đi trong giờ thứ tư.",
+  "hints": [
+   "Tổng quãng đường 4 giờ là 50 × 4 = 200 (km).",
+   "Trừ đi tổng quãng đường 3 giờ đầu."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng quãng đường ô tô đi trong 4 giờ là:",
+    "expression": "50 × 4 = 200 (km)"
+   },
+   {
+    "label": "Tổng quãng đường ô tô đi trong 3 giờ đầu là:",
+    "expression": "44 + 52 + 48 = 144 (km)"
+   },
+   {
+    "label": "Giờ thứ tư ô tô đi được số ki-lô-mét là:",
+    "expression": "200 - 144 = 56 (km)"
+   }
+  ],
+  "checkNote": "(44 + 52 + 48 + 56) : 4 = 200 : 4 = 50 (km).",
+  "finalAnswerText": "56 km",
+  "answers": [
+   {
+    "label": "Quãng đường giờ thứ tư",
+    "value": 56,
+    "unit": "km"
+   }
+  ]
+ },
+ {
+  "id": "tbc-33",
+  "title": "Tìm số còn lại biết trung bình cộng hai số",
+  "category": "trung-binh-cong",
+  "difficulty": "advanced",
+  "prompt": "Trung bình cộng của hai số là 185. Biết số thứ nhất là 162. Tìm số thứ hai.",
+  "givenFacts": [
+   "Trung bình cộng hai số: 185",
+   "Số thứ nhất: 162"
+  ],
+  "questionAsked": "Tìm số thứ hai.",
+  "hints": [
+   "Tổng của hai số là 185 × 2.",
+   "Lấy tổng trừ đi số thứ nhất."
+  ],
+  "solutionItems": [
+   {
+    "label": "Tổng của hai số là:",
+    "expression": "185 × 2 = 370"
+   },
+   {
+    "label": "Số thứ hai là:",
+    "expression": "370 - 162 = 208"
+   }
+  ],
+  "checkNote": "(162 + 208) : 2 = 370 : 2 = 185.",
+  "finalAnswerText": "208",
+  "answers": [
+   {
+    "label": "Số thứ hai",
+    "value": 208,
+    "unit": ""
+   }
+  ]
+ }
+]
