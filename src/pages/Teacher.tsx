@@ -64,20 +64,6 @@ function CopyLink({ id }: { id: string }) {
   );
 }
 
-function EmbedGuide({ id }: { id: string }) {
-  return (
-    <details className="card p-5">
-      <summary className="text-base font-bold">Nhúng phiếu vào Google Sites của lớp</summary>
-      <ol className="mt-3 list-decimal space-y-2 pl-5 text-base text-slate-700">
-        <li>Bấm <b>Sao chép link</b> ở trên để lấy đường link của phiếu.</li>
-        <li>Mở trang Google Sites của lớp ở chế độ chỉnh sửa, chọn <b>Chèn → Nhúng</b> (Insert → Embed), dán link rồi bấm Chèn.</li>
-        <li>Kéo khung cho đủ rộng và cao, sau đó bấm <b>Xuất bản</b>. Học sinh làm phiếu ngay trên trang của lớp.</li>
-      </ol>
-      {location.protocol !== "https:" && <p className="mt-3 text-sm text-amber-ink">Google Sites chỉ nhúng được địa chỉ https. Link hiện tại là {linkOf(id).split("?")[0]}, cô cần đưa web lên máy chủ có https trước.</p>}
-    </details>
-  );
-}
-
 function SheetList({ data, open }: { data: Overview; open: (id: string) => void }) {
   if (!data.assignments.length) return <p className="card p-8 text-center text-base">Chưa có phiếu nào. Bấm “Tạo phiếu mới” để giao bài cho lớp.</p>;
   const pending = data.assignments.reduce((n, a) => n + a.pending, 0);
@@ -258,7 +244,6 @@ function SheetDetail({ id, onBack }: { id: string; onBack: () => void }) {
           <div key={k} className="card p-4"><dt className="text-sm text-slate-600">{k}</dt><dd className="text-2xl font-bold tabular-nums">{v}</dd></div>
         ))}
       </dl>
-      <EmbedGuide id={id} />
       {missing.length > 0 && <details className="card p-5"><summary className="text-base font-bold">{missing.length} em chưa nộp</summary><p className="mt-2 text-base text-slate-700">{missing.map((s) => s.name).join(", ")}</p></details>}
       <section className="card overflow-hidden">
         <div className="flex flex-wrap items-center gap-3 border-b border-slate-200 p-4">
